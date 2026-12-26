@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "deepwiki": {
+      "url": "https://mcp.deepwiki.com/mcp"
+    },
+    "gh_grep": {
+      "url": "https://mcp.grep.app"
+    },
+    "ms_learn": {
+      "url": "https://learn.microsoft.com/api/mcp"
+    },
+    "you_free_search": {
+      "url": "https://api.you.com/mcp/free"
+    },
+    "ddg_search": {
+      "command": "uvx",
+      "args": [
+        "duckduckgo-mcp-server"
+      ]
+    },
+    "fetch_md": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    },
+    "arxiv": {
+      "command": "uvx",
+      "args": [
+        "arxiv-mcp-server"
+      ]
+    },
+    "wikipedia": {
+      "command": "uvx",
+      "args": [
+        "wikipedia-mcp"
+      ]
+    },
+    "working_notes": {
+      "command": "uvx",
+      "args": [
+        "mcp-sequential-thinking"
+      ]
+    }
+  }
+}

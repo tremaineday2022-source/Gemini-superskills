@@ -1,0 +1,539 @@
+{
+  "package_name": "gemini-community-superskills-pack",
+  "schema_standard": "Agent Skills Open Standard (agentskills.io SKILL.md + references/)",
+  "total_core_skills": 19,
+  "total_bonus_gem_suites": 51,
+  "total_bonus_modular_skills": 182,
+  "total_verified_core_files": 37,
+  "skills_summary": [
+    {
+      "name": "advanced-research-and-reporting",
+      "category": "01-flagship-superskills",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "agentic-tool-router",
+      "category": "02-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "deep-intent-brainstormer",
+      "category": "02-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "dual-ai-collab-protocol",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "efficiency-option-controller",
+      "category": "02-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "fast-research-pro",
+      "category": "03-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "gemini-web-auth-autopilot",
+      "category": "05-mobile-and-web-autopilot",
+      "file_count": 4,
+      "files": [
+        "SKILL.md",
+        "references/gemini-mobile-gem.md",
+        "references/obstacle-recovery.md",
+        "references/safe-auth-and-plugins.md"
+      ]
+    },
+    {
+      "name": "github-huggingface-dev",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "huggingface-spaces",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "human-mode-skill-router",
+      "category": "02-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "live-docs-code-accuracy",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "long-chat-memory-handoff",
+      "category": "03-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "multi-agent-task-splitter",
+      "category": "01-flagship-superskills",
+      "file_count": 3,
+      "files": [
+        "SKILL.md",
+        "references/cli-swarm-and-subagent-templates.md",
+        "references/swarm-board-and-portable-prompt.md"
+      ]
+    },
+    {
+      "name": "multi-level-coding-suite",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "speed-context-compactor",
+      "category": "03-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "systematic-thinker-debugger",
+      "category": "04-coding-debugging-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "voice-to-action-capture",
+      "category": "03-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "web-and-cli-navigator",
+      "category": "01-flagship-superskills",
+      "file_count": 4,
+      "files": [
+        "SKILL.md",
+        "references/mcp-and-cli-atlas.md",
+        "references/senior-and-form-playbooks.md",
+        "references/universal-portable-prompt.md"
+      ]
+    },
+    {
+      "name": "zero-auth-fast-research",
+      "category": "03-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "archive_path": "skills/advanced-research-and-reporting/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 8799,
+      "lines": 68,
+      "sha256": "c1917333c2636b98de55d110a95d25ffe73b71425c39ca8ed9ee5b9dd20045cb",
+      "skill_name": "advanced-research-and-reporting",
+      "skill_relative_path": "SKILL.md",
+      "category": "01-flagship-superskills",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/agentic-tool-router/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 3226,
+      "lines": 34,
+      "sha256": "dca8e8176ae10431a6216cc8a618c6b73f76bfbe517da37019b4aec1e6c5ebce",
+      "skill_name": "agentic-tool-router",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/deep-intent-brainstormer/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2737,
+      "lines": 34,
+      "sha256": "db2eaa73b221f181d9dc85fdb973565a5bafe93a7cc25fb9b7e52f8e84e4546f",
+      "skill_name": "deep-intent-brainstormer",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/dual-ai-collab-protocol/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 3841,
+      "lines": 60,
+      "sha256": "1d8598a573554b569b85cbcba45a2384fb2e9a58019eff71c6a0895a4ef3ab08",
+      "skill_name": "dual-ai-collab-protocol",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/efficiency-option-controller/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 1547,
+      "lines": 22,
+      "sha256": "b5be145bd8fbac21d6600082a7968c81b97a2230cf487ce760a9ee9f21881b4c",
+      "skill_name": "efficiency-option-controller",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/fast-research-pro/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2203,
+      "lines": 39,
+      "sha256": "aed65eed6e249f9e7201d0e5d67a0222d8807fed1d6f65a8ee9b3598e16e7ee7",
+      "skill_name": "fast-research-pro",
+      "skill_relative_path": "SKILL.md",
+      "category": "03-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/gemini-web-auth-autopilot/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 9894,
+      "lines": 118,
+      "sha256": "ca0f53e12a10aa72ba712a8a51353665924930b5558354348e488946e7c54bbd",
+      "skill_name": "gemini-web-auth-autopilot",
+      "skill_relative_path": "SKILL.md",
+      "category": "05-mobile-and-web-autopilot",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/gemini-web-auth-autopilot/references/gemini-mobile-gem.md",
+      "section": "skills",
+      "bytes_utf8": 2822,
+      "lines": 37,
+      "sha256": "c15164c219813fcdad8c837e2827487ae29944cb221a3277c016e4dd60ecd781",
+      "skill_name": "gemini-web-auth-autopilot",
+      "skill_relative_path": "references/gemini-mobile-gem.md",
+      "category": "05-mobile-and-web-autopilot",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/gemini-web-auth-autopilot/references/obstacle-recovery.md",
+      "section": "skills",
+      "bytes_utf8": 5619,
+      "lines": 64,
+      "sha256": "2607feef1f127f455c8a0987568e55df675732eef7459073deaf1852c649bab2",
+      "skill_name": "gemini-web-auth-autopilot",
+      "skill_relative_path": "references/obstacle-recovery.md",
+      "category": "05-mobile-and-web-autopilot",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/gemini-web-auth-autopilot/references/safe-auth-and-plugins.md",
+      "section": "skills",
+      "bytes_utf8": 5182,
+      "lines": 68,
+      "sha256": "648bdec76166168af9c3019e66e3f6049c5ad97021377a71a141a88bfcba44b4",
+      "skill_name": "gemini-web-auth-autopilot",
+      "skill_relative_path": "references/safe-auth-and-plugins.md",
+      "category": "05-mobile-and-web-autopilot",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/github-huggingface-dev/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2200,
+      "lines": 25,
+      "sha256": "0dbc20d9b6ce8a78edf16563f20ef26a5c2cb19db446b8331b068c7b6d851302",
+      "skill_name": "github-huggingface-dev",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/huggingface-spaces/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 18146,
+      "lines": 242,
+      "sha256": "99dfe85b248164fafd80703488889c1a24c973c888e7a7c9a0202f1d57aa09db",
+      "skill_name": "huggingface-spaces",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/human-mode-skill-router/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 5740,
+      "lines": 55,
+      "sha256": "b0f766cbe9d71345687817b3c8f9bf056d871a36682622c0abc63ff77aa64f62",
+      "skill_name": "human-mode-skill-router",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/live-docs-code-accuracy/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2255,
+      "lines": 33,
+      "sha256": "64cdd24594a55c9db37d6964d5a1312228d835e9619b492fe3e4dc8b985fee98",
+      "skill_name": "live-docs-code-accuracy",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/long-chat-memory-handoff/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 1829,
+      "lines": 42,
+      "sha256": "bef7883914d304292bf159494e32fe799631de517ddf9385351fc56f9b47339a",
+      "skill_name": "long-chat-memory-handoff",
+      "skill_relative_path": "SKILL.md",
+      "category": "03-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/multi-agent-task-splitter/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 9273,
+      "lines": 74,
+      "sha256": "f64d5fe375288177c53741dd8217765528887ac4de390368eac7142c35ee21a9",
+      "skill_name": "multi-agent-task-splitter",
+      "skill_relative_path": "SKILL.md",
+      "category": "01-flagship-superskills",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/multi-agent-task-splitter/references/cli-swarm-and-subagent-templates.md",
+      "section": "skills",
+      "bytes_utf8": 8325,
+      "lines": 139,
+      "sha256": "765c1a30309bfb0b087c76e4222c3cf1a1e5724030b4269232d0db6f883952b6",
+      "skill_name": "multi-agent-task-splitter",
+      "skill_relative_path": "references/cli-swarm-and-subagent-templates.md",
+      "category": "01-flagship-superskills",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/multi-agent-task-splitter/references/swarm-board-and-portable-prompt.md",
+      "section": "skills",
+      "bytes_utf8": 4632,
+      "lines": 63,
+      "sha256": "448307723866b148778db5ea8054153a6989587953c70a1b47b0b4d2270950fd",
+      "skill_name": "multi-agent-task-splitter",
+      "skill_relative_path": "references/swarm-board-and-portable-prompt.md",
+      "category": "01-flagship-superskills",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/multi-level-coding-suite/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2134,
+      "lines": 19,
+      "sha256": "8a39f296fc312bbd15989f71c4473ef9991844bbe99d0bfb206c21753453faba",
+      "skill_name": "multi-level-coding-suite",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/speed-context-compactor/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2370,
+      "lines": 36,
+      "sha256": "b69df29806bf9a2ff312ff568a84983dcc762be2589b1875a6c46742c435ae93",
+      "skill_name": "speed-context-compactor",
+      "skill_relative_path": "SKILL.md",
+      "category": "03-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/systematic-thinker-debugger/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2289,
+      "lines": 35,
+      "sha256": "ce8029b0c8475069b0989076e4a59d1acb849c4ca2c60fc814f0a3425e5d0f79",
+      "skill_name": "systematic-thinker-debugger",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-coding-debugging-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/voice-to-action-capture/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 1486,
+      "lines": 18,
+      "sha256": "8a794e6f70d75e98cad47edfb68f1a35a01ed58706ea6cdb9e34f4701705ed09",
+      "skill_name": "voice-to-action-capture",
+      "skill_relative_path": "SKILL.md",
+      "category": "03-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/web-and-cli-navigator/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 8170,
+      "lines": 80,
+      "sha256": "ff134c3b293461e460955936ace38120b39eb0f86e6474d2464a3e64c3daaae8",
+      "skill_name": "web-and-cli-navigator",
+      "skill_relative_path": "SKILL.md",
+      "category": "01-flagship-superskills",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/web-and-cli-navigator/references/mcp-and-cli-atlas.md",
+      "section": "skills",
+      "bytes_utf8": 6676,
+      "lines": 135,
+      "sha256": "5a6711f6a157888dd4e7c6b51538eefe018bc9ffefa32c1e93f06b64d2b589ba",
+      "skill_name": "web-and-cli-navigator",
+      "skill_relative_path": "references/mcp-and-cli-atlas.md",
+      "category": "01-flagship-superskills",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/web-and-cli-navigator/references/senior-and-form-playbooks.md",
+      "section": "skills",
+      "bytes_utf8": 4125,
+      "lines": 41,
+      "sha256": "2925b1f93d144e9de91f0cf72b9f10289d353ff79829d20f0a14028ad05ab3e0",
+      "skill_name": "web-and-cli-navigator",
+      "skill_relative_path": "references/senior-and-form-playbooks.md",
+      "category": "01-flagship-superskills",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/web-and-cli-navigator/references/universal-portable-prompt.md",
+      "section": "skills",
+      "bytes_utf8": 2792,
+      "lines": 31,
+      "sha256": "6460deea36de20b1bb6eae1fec4c040ec114b92198365a40f259675e502518d0",
+      "skill_name": "web-and-cli-navigator",
+      "skill_relative_path": "references/universal-portable-prompt.md",
+      "category": "01-flagship-superskills",
+      "role": "supplementary_reference"
+    },
+    {
+      "archive_path": "skills/zero-auth-fast-research/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2214,
+      "lines": 36,
+      "sha256": "a6eff5b5562b47f6eb1b09365bfd591861e971e5475048e0b6d20cb3db2e8f5d",
+      "skill_name": "zero-auth-fast-research",
+      "skill_relative_path": "SKILL.md",
+      "category": "03-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "mcp-configs/ZERO_AUTH_MCP_AND_CONNECTORS_GUIDE.md",
+      "section": "mcp-configs",
+      "bytes_utf8": 2728,
+      "lines": 32,
+      "sha256": "b4b6e8371244280f04ff7bdf98f57b621eeca300a91b6b54eb787e1ccab1389d"
+    },
+    {
+      "archive_path": "mcp-configs/fast-daily-driver-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 451,
+      "lines": 25,
+      "sha256": "333d5ef5134287d7dbcd510a62682ef4c33fe91f847cce97b244e8664aef7fe5"
+    },
+    {
+      "archive_path": "mcp-configs/full-15-server-arsenal-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 2066,
+      "lines": 108,
+      "sha256": "e77745769df02d9c3f55008cadb39c07319732cb52e12c9d54eb6b251a72acca"
+    },
+    {
+      "archive_path": "mcp-configs/global-zero-auth-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 889,
+      "lines": 49,
+      "sha256": "ca24c36e2ab41002c1c92941aa07fcabfc871b5e0436932b16f09e3b22c4785d"
+    },
+    {
+      "archive_path": "mcp-configs/project-coding-and-browser-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 818,
+      "lines": 45,
+      "sha256": "4b707180e1281e1df85b1b539c43227fa045d03392c076a20ffd20cf2a7299d5"
+    },
+    {
+      "archive_path": "mcp-configs/vscode-copilot-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 447,
+      "lines": 27,
+      "sha256": "1b27d2199fb1a876c2c91a52d481a36318c2b7fbfcb324cfe6b295ab1385f4f2"
+    },
+    {
+      "archive_path": "guides/AI_SETUP_AND_IMPORT_GUIDE.md",
+      "section": "guides",
+      "bytes_utf8": 5630,
+      "lines": 75,
+      "sha256": "c89fa04229cbc48ead9540e2862632b12ef37cf4b2cd67136f3ac0c16ac4b150"
+    },
+    {
+      "archive_path": "guides/COMMAND_CHEATSHEET.md",
+      "section": "guides",
+      "bytes_utf8": 3111,
+      "lines": 27,
+      "sha256": "fa0cf5b367d009ab91465f97b2c4d1a07e427c5e7c8deca9d189b779d17537d0"
+    },
+    {
+      "archive_path": "guides/HUMAN_QUICKSTART_GUIDE.md",
+      "section": "guides",
+      "bytes_utf8": 2633,
+      "lines": 40,
+      "sha256": "af2e4df22547b0bda5223f8e15d752152acbbb26e977003b8b301d48b1ba27ea"
+    },
+    {
+      "archive_path": "guides/MASTER_AGENTS_BRAIN.md",
+      "section": "guides",
+      "bytes_utf8": 4156,
+      "lines": 51,
+      "sha256": "5b7a4354a44b340d12b7fffd3f96d2b03d06168c1389b3c66ce6114655850ab2"
+    }
+  ]
+}

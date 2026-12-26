@@ -1,0 +1,4374 @@
+{
+  "compiled_at_utc": "2026-12-10 22:42 UTC",
+  "source_folder": "My Drive / AI SKILLS",
+  "source_folder_id": "1m_xBDFXL_bsB7gQSfV0wRL_BN4vmY9bD",
+  "counts": {
+    "total_suites": 51,
+    "total_source_files_processed": 549,
+    "modular_skills": 182,
+    "reference_sheets": 182,
+    "python_tools": 29,
+    "quick_starts": 51,
+    "extra_from_inner_zips": 0
+  },
+  "outputs": {
+    "00_START_HERE_FRIEND_GUIDE.md": {
+      "bytes": 4077
+    },
+    "01_ULTIMATE_AI_SKILLS_SUPERDOC.md": {
+      "bytes": 950144,
+      "est_tokens": 236423
+    },
+    "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md": {
+      "bytes": 190954,
+      "est_tokens": 47710
+    },
+    "03_QUICK_START_ALL_51_SUITES_COMPACT.md": {
+      "bytes": 105117,
+      "est_tokens": 26180
+    },
+    "04_GEMINI_GEM_ROUTER_INSTRUCTIONS.txt": {
+      "bytes": 2773
+    }
+  },
+  "files": [
+    {
+      "source_path": "00_MASTER_INDEX.md",
+      "sha256": "39fcb4462cb7c10b2d4222468d09d350a3d4fd6592dc96619bbe6eeba0fb5e8e",
+      "bytes": 13744,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "master_index"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/README.md",
+      "sha256": "ecbf429331613035595201008401dc5179e2c64a6c95cef2e902f2cdf6d96ab5",
+      "bytes": 901,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-electronics-arduino-and-esp32/SKILL.md",
+      "sha256": "43f99a825c7538cb05b74add3f692beb2a2f69c7541ea198f490a84d06b327e8",
+      "bytes": 1947,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-001"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-electronics-arduino-and-esp32/references/electronics-pin-and-safety-sheet.md",
+      "sha256": "a3dcfe25a75f094d3c3026e591762cb301647540bfcb5beda23e7bcebf1b6fdd",
+      "bytes": 500,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-001-REF-1"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-fdm-and-resin-design-rules/SKILL.md",
+      "sha256": "3ba9692576107c33c14b4ab5e40d6479c7118379dbc046f73c882e949374e954",
+      "bytes": 2473,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-002"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-fdm-and-resin-design-rules/references/fdm-vs-resin-tolerance-sheet.md",
+      "sha256": "0ddbb7efec7f821beb64d61c123110800c760ebac4eba3f40536e448cde4c0c7",
+      "bytes": 770,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-002-REF-1"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-materials-and-print-troubleshooting/SKILL.md",
+      "sha256": "bea1905733be47eeebbc364d03d4b0ded8650f6f509f03b0e71cdba18e7c5f3a",
+      "bytes": 2159,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-003"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-materials-and-print-troubleshooting/references/filament-and-defect-triage.md",
+      "sha256": "c3bac13f438bdc7274ad6e1294d1f55b1aceaec3feb4312ea4b05050e3c798e7",
+      "bytes": 495,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-003-REF-1"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/ALL_MAKER_SKILLS_MASTER_PROMPT.md",
+      "sha256": "6827f50901b2f753d2244a3474105f478995d8332b326307d66d22bd37714b8b",
+      "bytes": 9222,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "3D Skills/README.md",
+      "sha256": "3e45ca86ab75a9c1570a44f5637f369d8d7ab5da0b29ebb1dd9ce66ad38d72e5",
+      "bytes": 4020,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "3D Skills/3d-art-direction/SKILL.md",
+      "sha256": "76b246f47d3f3b47f28e4adabc1e763a3c205227cb8330298a7998c37dea4af0",
+      "bytes": 7011,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-004"
+    },
+    {
+      "source_path": "3D Skills/3d-art-direction/references/style-and-aura-matrix.md",
+      "sha256": "8d3dea4a4fa69da83614cfc32a7bac475460ddbf4e03d61a1128aed33a3ef185",
+      "bytes": 6351,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-004-REF-1"
+    },
+    {
+      "source_path": "3D Skills/3d-modeling-curves/SKILL.md",
+      "sha256": "7a927c2e7c31e64603384fec36896d0a4c89d6af82e6ca93cf5bf198c73c565f",
+      "bytes": 6433,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-005"
+    },
+    {
+      "source_path": "3D Skills/3d-modeling-curves/references/topology-and-curve-patterns.md",
+      "sha256": "5eb9481ce739c550f90176179f27db336443bc69e1c7a4962e4edbd4808e4b3d",
+      "bytes": 4101,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-005-REF-1"
+    },
+    {
+      "source_path": "3D Skills/3d-spatial-qa-and-collision-audit/SKILL.md",
+      "sha256": "526b7be5f9c39e1473ae8604aa1c5633999a1ed71cb9bc85fcbd19c558f04c7c",
+      "bytes": 3910,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-006"
+    },
+    {
+      "source_path": "3D Skills/3d-spatial-qa-and-collision-audit/references/architectural-clearance-and-clash-matrix.md",
+      "sha256": "b18fba2f7d799ca3d74263ab1e1f54835c617ac9a1c36bd4bef82553d23893fd",
+      "bytes": 3529,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-006-REF-1"
+    },
+    {
+      "source_path": "3D Skills/3d-texture-pbr-design/SKILL.md",
+      "sha256": "f64447dbfc90abb5d426cdace8486b9dab5189fae5a1e4f84298e8ee856bf5ca",
+      "bytes": 6866,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-007"
+    },
+    {
+      "source_path": "3D Skills/3d-texture-pbr-design/references/pbr-and-stylized-material-library.md",
+      "sha256": "98fd118149c2c68d3cb979d882f3cc9e37a8b05ed8d6e2e14c2f6fab21b53222",
+      "bytes": 4472,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-007-REF-1"
+    },
+    {
+      "source_path": "3D Skills/game-dev-3d-shaders/SKILL.md",
+      "sha256": "4ab473da2848652a44e5fc468b2c1d104ab3ae81441cd21e07218f5065406153",
+      "bytes": 5695,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-008"
+    },
+    {
+      "source_path": "3D Skills/game-dev-3d-shaders/references/shader-snippets.md",
+      "sha256": "3c30a3034e06ea2089d21199ce7a7a9e7e9746ce82ea5830e514bcbec483bf7b",
+      "bytes": 4548,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-008-REF-1"
+    },
+    {
+      "source_path": "3D Skills/game-illustration-concept/SKILL.md",
+      "sha256": "d7e008adad1ca19b67816175946297edb314f8c35b961cf0adae2ef59b426c34",
+      "bytes": 5138,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-009"
+    },
+    {
+      "source_path": "3D Skills/game-illustration-concept/references/concept-prompt-blueprints.md",
+      "sha256": "93101075c4a8c5162104c30087372ce05425a787ec864c6b5ae0ab1a0cefff4e",
+      "bytes": 3680,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-009-REF-1"
+    },
+    {
+      "source_path": "3D Skills/ALL_3D_SKILLS_MASTER_PROMPT.md",
+      "sha256": "a76cd20f9251fea7f0dc24bcdd9066733958c622004c09350d4b5de1ff1e0a49",
+      "bytes": 62931,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/README.md",
+      "sha256": "b6ff54509d796e841daa61c72551fde6da74b226c1cffee3cc095bc3706e4c3f",
+      "bytes": 930,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/academic-reading-and-lit-reviews/SKILL.md",
+      "sha256": "44d0192a20273b9940a3335c45090738dd32e4505151bb91d9e912be6b723b83",
+      "bytes": 1957,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-010"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/academic-reading-and-lit-reviews/references/lit-review-matrix-and-critique.md",
+      "sha256": "ec1c2b1f102b3b38eaa77ef678af647e923b789745195fab3053daf94b1026e5",
+      "bytes": 669,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-010-REF-1"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/academic-thesis-and-paper-structure/SKILL.md",
+      "sha256": "bbd44f57100fe106bbe86323a7d4db6364ec7a75b07e06218e81553f98a2d6ad",
+      "bytes": 1867,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-011"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/academic-thesis-and-paper-structure/references/imrad-and-rebuttal-templates.md",
+      "sha256": "339992fe9caad96604f175e40789a56406847d6d6e1493e1bcd47d255d13a7e3",
+      "bytes": 625,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-011-REF-1"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/study-exam-prep-and-retention/SKILL.md",
+      "sha256": "1b256b4ada03d5631f8b6ebcb15ee71d1f1c37ced9f2bbe08603c098cd38270f",
+      "bytes": 2077,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-012"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/study-exam-prep-and-retention/references/exam-error-log-and-schedule.md",
+      "sha256": "33b626114a3f85317b45f43f7bb45219fb5061feb6095cca80f408c9a0b9c5d8",
+      "bytes": 751,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-012-REF-1"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/ALL_ACADEMIC_SKILLS_MASTER_PROMPT.md",
+      "sha256": "c75c0042ecf680e6dbf71bf6f06b767b08b818ef7974de0daf78b6186e6e47cb",
+      "bytes": 8800,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/README.md",
+      "sha256": "abab14b9931136e662bfd8cc06a64e4d898cb87392cfbce684a49c495927a1ea",
+      "bytes": 1131,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-context-and-memory/SKILL.md",
+      "sha256": "c421df304a646db2c044a02c0da7dbae6f5d71aa8840382e7dd2517807216bfa",
+      "bytes": 2449,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-013"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-context-and-memory/references/context-budgeting-guide.md",
+      "sha256": "c17605b026e58584e131e505a190a0b0d7a1a5403aea6c3f6fca83160240cb0a",
+      "bytes": 908,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-013-REF-1"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-hallucination-and-bias-defense/SKILL.md",
+      "sha256": "bd82d9f6e5963bb662f19f9668d855f726dc5f82181bc9ba9ed46010f22d5c8d",
+      "bytes": 2165,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-014"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-hallucination-and-bias-defense/references/anti-hallucination-checklist.md",
+      "sha256": "510e5cbbe2512a9ed3f935081f3dac81588897a1b2b308de26b7f5eec0731f12",
+      "bytes": 712,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-014-REF-1"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-multi-model-routing/SKILL.md",
+      "sha256": "32282b9bf79d4421aa791afac3628aec470e4c9fd889c995c31cf85402680f61",
+      "bytes": 2908,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-015"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-multi-model-routing/references/multi-model-workflows.md",
+      "sha256": "f4c4d76c2cc7242cfd781cdee1d149165179d27c351a7effc24301a6db4d3c57",
+      "bytes": 1123,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-015-REF-1"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-prompt-engineering/SKILL.md",
+      "sha256": "79e0d08a69f91181d1b78f70a093bea28980ef365126d0b7de64bda2efef77d2",
+      "bytes": 3542,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-016"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-prompt-engineering/references/prompt-patterns-and-anti-patterns.md",
+      "sha256": "70a4e152a499b41c153d14ec934c54d7388d1af59220f8ecf64b3ba9c2e2e382",
+      "bytes": 1480,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-016-REF-1"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-skill-architect/SKILL.md",
+      "sha256": "6c3ec4e00b382445bc928e08f92a1b89c7a5756e21e9fb3fa7d0434b17047a97",
+      "bytes": 3152,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-017"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-skill-architect/references/skill-design-checklist.md",
+      "sha256": "6ca35e38cd349a42908b501a5e179a1702c9528d727aaaa5c7f9beffb3a96271",
+      "bytes": 1038,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-017-REF-1"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/ALL_PROMPTING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "b578fe6721621e46494050e85e4bce381387570607c53fbf0a5301c2082e45e6",
+      "bytes": 20540,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/README.md",
+      "sha256": "2a20064dc1cb0d799de7c6fd2435e7161fccec985fb8d7073133a9dda514ae04",
+      "bytes": 893,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/baking-bakers-math-and-pastry-science/SKILL.md",
+      "sha256": "f7fc056ef945551a6c1531bb8ff71383c6cf69968467e59fdbaebe387e9fe84b",
+      "bytes": 2273,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-018"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/baking-bakers-math-and-pastry-science/references/baking-ratios-and-troubleshooting.md",
+      "sha256": "edb951400f79d7fcc1f27a0d0ac3fa4e19f46a0e8f6364bf736ac93a55d6298f",
+      "bytes": 1157,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-018-REF-1"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/baking-sourdough-yeast-and-fermentation/SKILL.md",
+      "sha256": "5d6141bbeea95cec6fa808ddff9fef53100e75ae847ec34bd95f7b9a51af0000",
+      "bytes": 1837,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-019"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/baking-sourdough-yeast-and-fermentation/references/fermentation-temp-and-crumb-reading.md",
+      "sha256": "beaf690349dc7b9ac1c5a16cf6ce8134b07257f2a364fb7c553cb69d820d5efe",
+      "bytes": 1166,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-019-REF-1"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/craft-specialty-coffee-and-tea-extraction/SKILL.md",
+      "sha256": "42229854fcabd6f7ef2f18f70bf9c0fe3d6f7d60609153d0c93574b7c2d54bc1",
+      "bytes": 1962,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-020"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/craft-specialty-coffee-and-tea-extraction/references/coffee-compass-and-tea-steep-chart.md",
+      "sha256": "4f38d0ad409680657d2402393a61fd3564cea4cc4eb80cfd46e88d2589a77b06",
+      "bytes": 855,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-020-REF-1"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/ALL_BAKING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "f855606e9c15f45fc912340763840527d31fc554a37233d706f861f77ae41893",
+      "bytes": 10174,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/README.md",
+      "sha256": "e2597adcde5ad3c04e683ba69e45d96f78ca848e35e426a3d8e63446f638426c",
+      "bytes": 995,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-content-and-distribution-engines/SKILL.md",
+      "sha256": "17040e777a7b322b8057beca5c04df434fc6326c7152f814ae8e1e9112716d5b",
+      "bytes": 1561,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-021"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-content-and-distribution-engines/references/content-hooks-and-cadence.md",
+      "sha256": "f0995106821874c75c4aac15e3b07c9d0ba4130146c6e3a88f6cfe3d178e30d3",
+      "bytes": 754,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-021-REF-1"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-copywriting-and-positioning/SKILL.md",
+      "sha256": "4ff35aa328003e1aa681d81cb707d500d8d4a5f6ddf13e8f8e8b629dd2689256",
+      "bytes": 1762,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-022"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-copywriting-and-positioning/references/copywriting-formulas-and-rewrites.md",
+      "sha256": "6eee997ce68b73f1ab8a70a11edba31511797b195161bf12c08b79ebf33b4cc8",
+      "bytes": 478,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-022-REF-1"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-unit-economics-and-metrics/SKILL.md",
+      "sha256": "7fd63c85f6e13515b74c5e98003bfb212eecf85796562cf2b0dcb95fc479b5d9",
+      "bytes": 1570,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-023"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-unit-economics-and-metrics/references/unit-economics-benchmarks.md",
+      "sha256": "1d1b44921eb3efce44d9a560085b97cb3ec0190168036981b67a4d72d0981d25",
+      "bytes": 453,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-023-REF-1"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-validation-and-offer-design/SKILL.md",
+      "sha256": "a1d0cc13f14b0e243b18801e37cb13e4e8c2ba815d76d05a64bdce8e7630bc31",
+      "bytes": 1678,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-024"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-validation-and-offer-design/references/validation-and-pricing-guide.md",
+      "sha256": "c956d091807f61b1063aadb6735081a640a71398601ac1ef12f8ce7e870f6626",
+      "bytes": 594,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-024-REF-1"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/ALL_BUSINESS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "113fcaf438f63eecd71dfe3070857686a2c2b50da235ed816b34fc3d6672d3a0",
+      "bytes": 9854,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/README.md",
+      "sha256": "280468065d165e613b529d43bdf3c5e845b377e6d57dfd8ee5afe3fb31cecebd",
+      "bytes": 971,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-interview-mastery/SKILL.md",
+      "sha256": "5456277d268a5e56734b7254813cb565e3d4e18421f336a427a971679716438c",
+      "bytes": 2003,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-025"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-interview-mastery/references/star-story-bank-and-questions.md",
+      "sha256": "0b95f4e6728f2d9f8ded58855949ca8ad3c85ac3748178c484063e2e82e4e509",
+      "bytes": 602,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-025-REF-1"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-pivots-and-90-day-ramp/SKILL.md",
+      "sha256": "4c9613870b1550b0e99dd05dc6adab60cef47dd9531ce48d633b5d3cac09bc1f",
+      "bytes": 1838,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-026"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-pivots-and-90-day-ramp/references/networking-and-onboarding-templates.md",
+      "sha256": "51fd92c5d18023ea36b06b1787de2e09cc1bf3dee3d567f55a626e4560874390",
+      "bytes": 628,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-026-REF-1"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-resumes-and-portfolios/SKILL.md",
+      "sha256": "1103e17a82060f8b7c58a6fae9ed95ab5d4dc9b6de685cc788190c4051bdf5d7",
+      "bytes": 1853,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-027"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-resumes-and-portfolios/references/resume-xyz-and-portfolio-guide.md",
+      "sha256": "cbd74aeef9c28d2ba134ec0961c7a9035f994be52fdee62754a8cba6f6095bfa",
+      "bytes": 691,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-027-REF-1"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-salary-and-offer-negotiation/SKILL.md",
+      "sha256": "0b69d7206263b2b54cc34234467717b8b81d14421fd7978a27ddb0711f9307ff",
+      "bytes": 1846,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-028"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/career-salary-and-offer-negotiation/references/negotiation-scripts.md",
+      "sha256": "6ab6ac6a0857ad4f32ba2941265e8467f5abac75a665821a6183464bd5413122",
+      "bytes": 703,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-028-REF-1"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/ALL_CAREER_SKILLS_MASTER_PROMPT.md",
+      "sha256": "b3f9403c932aa476573d8d86b7d8ea603a441fd5c32bc4fbc55eed99ba8f68a6",
+      "bytes": 11140,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/README.md",
+      "sha256": "730382a616b93faebe0db3e91be4293a62d5206bed2b11e07b80b4d9b81e0ed6",
+      "bytes": 933,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-after-loss-30day-logistics/SKILL.md",
+      "sha256": "737442a9f1ab720c1fa935f6e9ed7ca5785faf8cca5efc7f25e72cf9b9c7a7f3",
+      "bytes": 2311,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-029"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-after-loss-30day-logistics/references/first-48hrs-and-30day-checklist.md",
+      "sha256": "f5947112dc154153ae56ba9ac8cee38a1f08bc92bab92d6bb81ec2e0860e22aa",
+      "bytes": 870,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-029-REF-1"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-documents-communication-and-burnout/SKILL.md",
+      "sha256": "cbb2c20d431b6e21721a320a40ebc735e726d445027ced658b6ba008c2b8ee48",
+      "bytes": 2538,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-030"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-documents-communication-and-burnout/references/poa-directives-and-caregiver-support.md",
+      "sha256": "fd314705a97ca36196ff96d74783da003b65631fe0fa2bf5af44009c71ef861c",
+      "bytes": 684,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-030-REF-1"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-hospital-discharge-and-home-safety/SKILL.md",
+      "sha256": "aec02453f6e65a3aa215eeb432d09651d7476cc1bb8c9f6fba687271f0c91414",
+      "bytes": 2475,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-031"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/care-hospital-discharge-and-home-safety/references/discharge-and-fallproofing-checklist.md",
+      "sha256": "61d4131f040284c54be493e56aa1369ae2510ddf1c606b64600ef68fa6859707",
+      "bytes": 1011,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-031-REF-1"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/ALL_CAREGIVING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "cce6230668c2a7eae80eaa2d4e7c7101ee9c9ae502fcfb9ce07f56e86c2ec30b",
+      "bytes": 10791,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/README.md",
+      "sha256": "a683ff0bba8130d4f0e42147eefe90d083d503b90a0419ac316b6ee335af8600",
+      "bytes": 895,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-board-game-teaching-and-heuristics/SKILL.md",
+      "sha256": "9a90a5e2fdd8b830f63df7783fa202004fb7d0803559acccfaf8d5ece1e5bdbc",
+      "bytes": 2039,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-032"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-board-game-teaching-and-heuristics/references/five-minute-rulebook-teach.md",
+      "sha256": "5571069f92864604b27870c6f7c7a44437a393ec560688195fc6576616d4bc81",
+      "bytes": 920,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-032-REF-1"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-chess-improvement-and-blunder-defense/SKILL.md",
+      "sha256": "db4f00707a8992d6edc7d1dd1b4117e788e0474c60cb227450c16a53b211301a",
+      "bytes": 1939,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-033"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-chess-improvement-and-blunder-defense/references/cct-checklist-and-postgame-review.md",
+      "sha256": "b23d9a9eb0016fa51bfa7bb445ce46454ff545f4613f3875aeb00e77b4b89c39",
+      "bytes": 870,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-033-REF-1"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-ev-odds-and-tilt-control/SKILL.md",
+      "sha256": "f21715eb22540783550b35030a5eef06792d86dc5587577bce6212eefe4e16d3",
+      "bytes": 1930,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-034"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-ev-odds-and-tilt-control/references/ev-pot-odds-and-mental-game.md",
+      "sha256": "5dbbea76346ec6607e6a575f364535de800f4226f8e03108a43f4491abfe040f",
+      "bytes": 830,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-034-REF-1"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/ALL_STRATEGYGAMES_SKILLS_MASTER_PROMPT.md",
+      "sha256": "09ee1a1dff969ac43e2012ac95eacfab522db045a1e5676c81f498d4cffe8110",
+      "bytes": 9436,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Coding/README.md",
+      "sha256": "babc7e67df2f636dc480125c5b9f3ec9e7d75b3c91ec11b9342dff51d1d04d01",
+      "bytes": 3291,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Coding/coding-foundations-to-principal/SKILL.md",
+      "sha256": "247905dc61a143a4a55ef307403b4a2bf68660a97dcbb7dc64df131164e5e5fd",
+      "bytes": 4730,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-035"
+    },
+    {
+      "source_path": "Coding/coding-foundations-to-principal/references/rank-ladder-and-debugging-playbook.md",
+      "sha256": "daeac15d47d79ed0dc9c4d908928d69d2aa841ca23fff2b3904381ac76d90a83",
+      "bytes": 2286,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-035-REF-1"
+    },
+    {
+      "source_path": "Coding/coding-fullstack-web/SKILL.md",
+      "sha256": "8467cbd95711ce9ee5ca6deda7e1f8d2b67f4abc57618d3bfdafe2de0b9e64fc",
+      "bytes": 3597,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-036"
+    },
+    {
+      "source_path": "Coding/coding-fullstack-web/references/web-architecture-and-stack-patterns.md",
+      "sha256": "a1984dbbfb7df9ece9f1f5d5617f446bb1e0e7bfc6b976e686841c63eee4da5c",
+      "bytes": 2067,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-036-REF-1"
+    },
+    {
+      "source_path": "Coding/coding-github-mastery/SKILL.md",
+      "sha256": "81cf3d059e8ae8a7e6b2352a89bac26f32714944d7a3c75c22c40ec84f1bb0cc",
+      "bytes": 4207,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-037"
+    },
+    {
+      "source_path": "Coding/coding-github-mastery/references/github-cli-and-actions-blueprints.md",
+      "sha256": "f37ee57342aad18d2803677e5075334db3bce567f9fdbcad6ed4f401dc28baaf",
+      "bytes": 1867,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-037-REF-1"
+    },
+    {
+      "source_path": "Coding/coding-huggingface-ai-ml/SKILL.md",
+      "sha256": "de5e757220b9c0fe5cd4c7536bb939241824690ebe4eb5c6e83fc72dd4588925",
+      "bytes": 4694,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-038"
+    },
+    {
+      "source_path": "Coding/coding-huggingface-ai-ml/references/huggingface-cli-and-training-recipes.md",
+      "sha256": "8c037d567b9c78c4dd0aa94e20017ac3df002d0b8a02b01cf96113f7493d34d1",
+      "bytes": 2860,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-038-REF-1"
+    },
+    {
+      "source_path": "Coding/coding-mobile-desktop-apps/SKILL.md",
+      "sha256": "4a5830673182b11b50c7d95704554db002679f261a266278b6c410e8ffd3f56b",
+      "bytes": 3288,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-039"
+    },
+    {
+      "source_path": "Coding/coding-mobile-desktop-apps/references/app-architecture-and-release-guide.md",
+      "sha256": "cee2c1416dcc1398114ab9bad8c0c3f84660777eda2479410cc385a827690738",
+      "bytes": 1884,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-039-REF-1"
+    },
+    {
+      "source_path": "Coding/coding-universal-ai-workflow/SKILL.md",
+      "sha256": "cd66ba6f56ad50d01d909e9219e90bc8c0ac7990290f786fec41767fd40b9f12",
+      "bytes": 3046,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-040"
+    },
+    {
+      "source_path": "Coding/coding-universal-ai-workflow/references/cross-ai-coding-tuning-guide.md",
+      "sha256": "65ecc4da12228391cadce733d10ad2b990318c80d313a0a67a83354d969b00b3",
+      "bytes": 3530,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-040-REF-1"
+    },
+    {
+      "source_path": "Coding/ALL_CODING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "55551d8ac947b852ad6b62fdc3ee5f03598415b33423450b07594bfb9597cbb5",
+      "bytes": 39384,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/README.md",
+      "sha256": "7d21e9f26927c1e1da98215d7817b2c31960249090a5e2cd5efc033da4e138b6",
+      "bytes": 861,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-camera-blocking-and-eye-flow/SKILL.md",
+      "sha256": "21af92acedf1519176441dc1df108620b85759f553f96c6612b40772c253333e",
+      "bytes": 1903,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-041"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-camera-blocking-and-eye-flow/references/180-rule-and-balloon-reading-order.md",
+      "sha256": "b2c1f407f011b5b852ab4a96e3f333b2040a93af67d695060ee86214e82fd48a",
+      "bytes": 985,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-041-REF-1"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-comic-scripts-and-storyboards/SKILL.md",
+      "sha256": "db690d7b2beb54301f6f1786cf7a4b380459b1f50fa89fc7c90a6f86c3b1e2e1",
+      "bytes": 1803,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-042"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-comic-scripts-and-storyboards/references/script-and-thumbnail-templates.md",
+      "sha256": "f9388fdfcd707e35eb27a12c35ce235bdc0eb492c1a4c794f601fdcb65db1d68",
+      "bytes": 838,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-042-REF-1"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-panel-pacing-and-page-turns/SKILL.md",
+      "sha256": "aa3d353fff76b35c92ad7491a51a25bfa6eb03db06a3edd2ea750a5becd4ecf4",
+      "bytes": 1911,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-043"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/visual-panel-pacing-and-page-turns/references/mccloud-transitions-and-page-rhythm.md",
+      "sha256": "f6fb8ff68b99677525d0bcf6f3db2d4cdf42c3ebb0f55bee57bee01f058be71b",
+      "bytes": 1025,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-043-REF-1"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/ALL_COMICS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "4dc39fd946bd6b8b190c9e8a3cccaf3352a4471f9f2913a9596dc85cc5f842a9",
+      "bytes": 9358,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/README.md",
+      "sha256": "319f6d74d04bea1de183e4f88c63c9cddaf0646e68b8481c590865f081395301",
+      "bytes": 879,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-boundaries-and-difficult-talks/SKILL.md",
+      "sha256": "1d51ccf9bdcb8ecd0aa5b0e0e8adf173a53d04d07ecd4ca9ef6f4a904c220376",
+      "bytes": 1839,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-044"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-boundaries-and-difficult-talks/references/boundary-and-feedback-templates.md",
+      "sha256": "6447905e834e42b4444869018c9e8f2e5d212dd551f1704f8980a62437cc64ed",
+      "bytes": 958,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-044-REF-1"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-everyday-negotiation-and-persuasion/SKILL.md",
+      "sha256": "a63debde5328e60a80a4513a210003ca5db2690d84705db2021ef5a6e9a7de0f",
+      "bytes": 1960,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-045"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-everyday-negotiation-and-persuasion/references/everyday-negotiation-playbook.md",
+      "sha256": "fea19c54fd5ad6df7d6f6106772074009cc7b80d2ed980efac16a472169fe8b4",
+      "bytes": 1073,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-045-REF-1"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-tactical-empathy-and-deescalation/SKILL.md",
+      "sha256": "25aeaadddc82a48fe2c12b92d9236c6ed187bb2656f7bd6e343fcffa4ef4348e",
+      "bytes": 1949,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-046"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/comms-tactical-empathy-and-deescalation/references/deescalation-and-labeling-scripts.md",
+      "sha256": "3c2f31e23a67aa3d7902579ad504dff305e92f3b74b7ac559c929236419fcc82",
+      "bytes": 1185,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-046-REF-1"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/ALL_COMMS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "503317a98d6c46778e2f4d8ad8ad2a90c0c21b4879f13eb88cac0482ae42b13d",
+      "bytes": 9878,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/README.md",
+      "sha256": "384ea65f49bc41c1341df8f504649e2390da361751640ffecd4a42345ab0c4bd",
+      "bytes": 916,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-consumer-rights-and-disputes/SKILL.md",
+      "sha256": "ec236da8b5b215ecc0d214f17736bd65796e4aef3806b434b108066412d563f1",
+      "bytes": 2095,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-047"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-consumer-rights-and-disputes/references/dispute-letter-templates.md",
+      "sha256": "18059d7a1cddad29a322b4aaa6b7ecdb248878d29ea50e8edd21797fe195e19e",
+      "bytes": 727,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-047-REF-1"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-plain-english-contract-review/SKILL.md",
+      "sha256": "1ed7681051341e0ceb35239421010a793e119bad7f7c2288eee17b61b599d2bd",
+      "bytes": 1795,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-048"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-plain-english-contract-review/references/contract-summary-worksheet.md",
+      "sha256": "efe94bd7b3065bce31f38986ad4c280e41ee0f500a170fe85e1ad8f9f0f55efb",
+      "bytes": 687,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-048-REF-1"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-red-flag-clause-detector/SKILL.md",
+      "sha256": "5201c0432363cf2d176eb1c4ec88a37025bd75b7279a561217fa50f7e63814d8",
+      "bytes": 2384,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-049"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/legal-red-flag-clause-detector/references/red-flag-clause-playbook.md",
+      "sha256": "3c15142d4fa37855f1a29538d3a5caa4d1b6b52b9d798fe94fdf2eafd6fca013",
+      "bytes": 754,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-049-REF-1"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/ALL_LEGAL_SKILLS_MASTER_PROMPT.md",
+      "sha256": "c5919f7e3b695f749a1c2b247ee9f5b44f14b6992a0b7b4fb267a28afed8030c",
+      "bytes": 9292,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/README.md",
+      "sha256": "a4df8c8d8b74042d317aec830c6746241068d97a5a776c11082ad80165574ffb",
+      "bytes": 978,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-budget-meal-prep/SKILL.md",
+      "sha256": "69a0182ae6042188bdf4bb85c01319511c887e002c32f95f844d7fd60e803ad0",
+      "bytes": 1895,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-050"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-budget-meal-prep/references/meal-prep-and-storage-guide.md",
+      "sha256": "b06d61dcb41b66d0b09887b5bd9ca35aa921838bed33df779f7e18d0c38c7ba0",
+      "bytes": 709,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-050-REF-1"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-flavor-and-technique/SKILL.md",
+      "sha256": "38240bae8292e7140bde6fc2a07c4c622a4afefb93484eecf0c4e7168316db6f",
+      "bytes": 2146,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-051"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-flavor-and-technique/references/flavor-rescue-and-temps.md",
+      "sha256": "0b22a27fbf33c58452d68b49e241a3bdcd794d605dd788c53e432ec3949a2439",
+      "bytes": 944,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-051-REF-1"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-fridge-improvisation-and-swaps/SKILL.md",
+      "sha256": "032cc7b2ab407d7aac31b9d7590255cd7a57d944ddf43606c2226a7c6c319f07",
+      "bytes": 2078,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-052"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-fridge-improvisation-and-swaps/references/substitution-matrix.md",
+      "sha256": "d6361c95db0ea87a77949c1381f1e6e524f85b98a7cb73c0ed21da96e5ff1016",
+      "bytes": 791,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-052-REF-1"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/nutrition-practical-macros-and-labels/SKILL.md",
+      "sha256": "2c39ffbd6204a657786a57ed3d4252db8aef93705bc783644bf4c0fb2b060511",
+      "bytes": 1981,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-053"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/nutrition-practical-macros-and-labels/references/macro-and-label-cheat-sheet.md",
+      "sha256": "b43ef10f5944e9a201d420052ca5dce539c924d1809aadc1fb83c4e600db4bee",
+      "bytes": 536,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-053-REF-1"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/ALL_COOKING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "d642c34da382c71daa5b440320104996239be2d7ca568898893a159e2f6ec96b",
+      "bytes": 12061,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/README.md",
+      "sha256": "12c61fa14a777db4d037ca2e4188badfb42fc1cc7cb9f09dc8367a546c0642a2",
+      "bytes": 1058,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-ai-llm-agent-security/SKILL.md",
+      "sha256": "5d6cc6a10036ab9aed997e688e82ba959497b03796b60710acdd89f421232c25",
+      "bytes": 2220,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-054"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-ai-llm-agent-security/references/ai-agent-security-controls.md",
+      "sha256": "7d703f48f226e068d5059a16e7adbe255302b202cc70f088d03f0c1b628c25d3",
+      "bytes": 780,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-054-REF-1"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-cloud-containers-cicd/SKILL.md",
+      "sha256": "91593c2f3c35a45e1ddde5de75fabd0329bd175f425539b41eefdb0014ef8ab2",
+      "bytes": 2301,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-055"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-cloud-containers-cicd/references/container-and-cicd-hardening.md",
+      "sha256": "a93338880bab7e1fc0600fcdebfd37d52a1d5afc4662484a5237d3d352de6f94",
+      "bytes": 681,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-055-REF-1"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-threat-modeling-and-triage/SKILL.md",
+      "sha256": "212c6f11a9030686d666e56c0396930aa296bc5f4361692d142222b784d645ec",
+      "bytes": 2131,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-056"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-threat-modeling-and-triage/references/stride-and-triage-playbook.md",
+      "sha256": "d0a3daf65778445850e5ca7866aa12947c79f45779981855f9303eeb4ea02386",
+      "bytes": 997,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-056-REF-1"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-web-api-owasp-defense/SKILL.md",
+      "sha256": "6e603f63b74663751f1fceb3f139f0e1798cca1bb41acb3f4227abbe6b358dbf",
+      "bytes": 2480,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-057"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-web-api-owasp-defense/references/owasp-defensive-checklist.md",
+      "sha256": "593b02eb94f3b550d417a2d9017fa3aca8e52d9802bbab9dad807afad0429039",
+      "bytes": 1138,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-057-REF-1"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/ALL_SECURITY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "77e0928ebbf1c9045eb4b124921456c191a9c1feaddda2301598399f288b6204",
+      "bytes": 13669,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/README.md",
+      "sha256": "d2ad6b7fdfbee485d129826c68d5e74df20ca7fd73bd55c9e14ca00fa92bf0c3",
+      "bytes": 868,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-excel-and-sheets-mastery/SKILL.md",
+      "sha256": "441dd79b0b7d61bd74a55aa160129f8776cc7f5feb9b49f632708289963c4a18",
+      "bytes": 1864,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-058"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-excel-and-sheets-mastery/references/excel-and-sheets-formula-bank.md",
+      "sha256": "bec948a1b39a67c530d1fdc5361d223ebe620e774700ea77f0a1f314c329a7ad",
+      "bytes": 595,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-058-REF-1"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-sql-and-exploratory-analysis/SKILL.md",
+      "sha256": "b206e70a9e53668e9ef571c420ba3864b8147229441cc11d0b83ea7934e840dd",
+      "bytes": 2055,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-059"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-sql-and-exploratory-analysis/references/sql-analytics-and-eda-patterns.md",
+      "sha256": "8057fc44359235d64d221043cbe3894d1f791a5b38cf514f606dbd22ef29e4c8",
+      "bytes": 747,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-059-REF-1"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-statistics-and-chart-craft/SKILL.md",
+      "sha256": "1b52e71bee4f9d131ea965c31dd6be60fa26e9f8d1f8c40c0401141a281c69fa",
+      "bytes": 1957,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-060"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-statistics-and-chart-craft/references/chart-chooser-and-bias-checklist.md",
+      "sha256": "7e1dcce0f55491ce58836889dd0ab9e0c2c4d1439ba314dda1ba23d7cce2d820",
+      "bytes": 492,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-060-REF-1"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/ALL_DATA_SKILLS_MASTER_PROMPT.md",
+      "sha256": "8d98f8a98511678bfea4d8b9751ea641e7f5974a35e0703b60fe50d97d0506e7",
+      "bytes": 8564,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/README.md",
+      "sha256": "60aba969a25d4a40bbdb63cd91ed13d9bf69be1f9cd9df8e9a0a25ac5548ef21",
+      "bytes": 855,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-72hr-kit-and-home-readiness/SKILL.md",
+      "sha256": "d7ba14c5bc5d040c3c0f2d598526ff28e85c1f72a59a216e061e3d0551e571c2",
+      "bytes": 2169,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-061"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-72hr-kit-and-home-readiness/references/72hr-kit-checklist.md",
+      "sha256": "00ed80c35d076d12fba89f854e7d42f23967603e1a13be336db9b6d975f930af",
+      "bytes": 643,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-061-REF-1"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-family-comms-and-triage-basics/SKILL.md",
+      "sha256": "d97ca223d709db34b47d57e3e22487b79c2ad44ef730696f8e1f37065f2a5451",
+      "bytes": 1754,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-062"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-family-comms-and-triage-basics/references/family-comms-card-template.md",
+      "sha256": "6aa7137aebd8eb1050914378be5f9c762786d4b9204910175e69cba0b56ff32d",
+      "bytes": 474,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-062-REF-1"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-weather-outage-and-evacuation/SKILL.md",
+      "sha256": "9613a6b2f33c89fc9b8c58b972522f247ca7bb762187ddd0c546d6578a054c12",
+      "bytes": 2089,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-063"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-weather-outage-and-evacuation/references/hazard-quick-cards.md",
+      "sha256": "59561e4c510f46087872d729c91478588bbe4bc1c616a77c93bedc4714af5d40",
+      "bytes": 533,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-063-REF-1"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/ALL_EMERGENCY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "a347fef804010a56a42f4b89ff219533134d13767de657b9b8ccf4bca7aa9c00",
+      "bytes": 8516,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/README.md",
+      "sha256": "fef4227c4b59ef7e7a72132756e5c1b4f767fb16b83d88e35790766366ba67ff",
+      "bytes": 846,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-budgets-and-group-splitting/SKILL.md",
+      "sha256": "d1cba897329fef879ae57d3fb65370ac80122de976a8b94659f2bc565fcf5709",
+      "bytes": 1647,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-064"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-budgets-and-group-splitting/references/group-split-etiquette.md",
+      "sha256": "5c15b05b7b5e943fa385d8994bdb7547f525029cde6e6c10f3226d8bfc204af2",
+      "bytes": 619,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-064-REF-1"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-food-drinks-and-guest-experience/SKILL.md",
+      "sha256": "1ee9f5faf24cf03c16a1213dd7e70e880f33612e08560083f258795afee4d965",
+      "bytes": 1952,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-065"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-food-drinks-and-guest-experience/references/catering-and-flow-cheat-sheet.md",
+      "sha256": "8a123dd22ad3c927d80b9bccce9e7602368a93f87017eff4932628a51a39efe5",
+      "bytes": 469,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-065-REF-1"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-timelines-and-run-of-show/SKILL.md",
+      "sha256": "32a8dac3654c3593867123969f1bc6d53ef00e73f22b2a6ddeb49799a6f4cf6e",
+      "bytes": 1678,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-066"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-timelines-and-run-of-show/references/run-of-show-template.md",
+      "sha256": "fa435c6dc8329bfe910fab82adbc77868177fa2e97896beefe3e30f4afb85288",
+      "bytes": 670,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-066-REF-1"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/ALL_EVENT_SKILLS_MASTER_PROMPT.md",
+      "sha256": "941ab1f386ede69708fc40e16424794a384b6329440ffaccf2edd4b1718accdb",
+      "bytes": 7887,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/README.md",
+      "sha256": "7dd00d27956c0739b5d6f3845faa7c14840e48992d4e8f6d84187821339d2bf5",
+      "bytes": 887,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/adhd-task-initiation-and-microsteps/SKILL.md",
+      "sha256": "9156bc86a8424051e18fb9a074f366e9caf4ee52a2f35838d9ecc3d0ac2f1724",
+      "bytes": 2131,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-067"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/adhd-task-initiation-and-microsteps/references/task-paralysis-unblockers.md",
+      "sha256": "7da6f11e8a4135dcd9cd30fdcfb0b949a397712ad849f38e53f0a4478be509fd",
+      "bytes": 1855,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-067-REF-1"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/executive-time-blindness-and-energy-pacing/SKILL.md",
+      "sha256": "051606345f886211cafc56a6b91204a97d8cad26a724e4fe8175d225c9b910c9",
+      "bytes": 1901,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-068"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/executive-time-blindness-and-energy-pacing/references/time-estimation-and-transitions.md",
+      "sha256": "9344440c5bb77cc528d106dd24415976127b5e5a03e85e42d9efe49408153402",
+      "bytes": 1097,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-068-REF-1"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/habit-environment-design-and-recovery/SKILL.md",
+      "sha256": "51545ef6696d82889968f9834fedba7a91b000ab23d5725eed69dcca80323066",
+      "bytes": 1644,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-069"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/habit-environment-design-and-recovery/references/friction-and-restart-playbook.md",
+      "sha256": "27099dda22becfae36922d5fb9bcb9bbfe7352fa05c874d34f6e8f9e33abb78a",
+      "bytes": 1185,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-069-REF-1"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/ALL_FOCUS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "2128f86f398d3d8f1adf62405d5851416672949a7377a96b9d76d1cabaefaf77",
+      "bytes": 10703,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/README.md",
+      "sha256": "cd299357d55913568feb1cd0e4d7d58666351026fe8770974f4f9a8781a05a99",
+      "bytes": 957,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-cardio-and-conditioning/SKILL.md",
+      "sha256": "84911881e8e696ead3eb6e48d901bbe3072af586a0017a719cdedd7fee931bad",
+      "bytes": 1555,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-070"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-cardio-and-conditioning/references/cardio-zones-and-weekly-plans.md",
+      "sha256": "a6d41d4f6fb8e63f17c3b6e3caa674aa964c0df4f6378876e140e713ca90ccc8",
+      "bytes": 583,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-070-REF-1"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-mobility-and-desk-posture/SKILL.md",
+      "sha256": "12c93dff6ccee2aa025ac01c412fc305638f63ed4d37b692475ed39395da583a",
+      "bytes": 1505,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-071"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-mobility-and-desk-posture/references/mobility-reset-routines.md",
+      "sha256": "41102564b8b0ec64cf48ae10b2af358f4d4ccdb21e1782a31f76f04b09c3c987",
+      "bytes": 456,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-071-REF-1"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-strength-and-hypertrophy/SKILL.md",
+      "sha256": "de2e65c70d90b02f0fac256f9728955b1f6f679de0afabf1b2fedcfac8c850fa",
+      "bytes": 2230,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-072"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-strength-and-hypertrophy/references/splits-and-rpe-guide.md",
+      "sha256": "58053eb84ed2f5ce64dea089754680d2f09eb1aaa6f5f1c3ce5259eafe826092",
+      "bytes": 895,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-072-REF-1"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/recovery-sleep-and-stress-hygiene/SKILL.md",
+      "sha256": "9bab1e6a3a7b15122f1b5b6b201f511c68f4bd10d29fef7af7926749d41dce01",
+      "bytes": 1882,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-073"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/recovery-sleep-and-stress-hygiene/references/sleep-and-deload-checklist.md",
+      "sha256": "d7449ea88defaaf650851056bf530b4e31b898697a619fa1a91c41addadb8dff",
+      "bytes": 545,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-073-REF-1"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/ALL_FITNESS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "15e7ffdb9032a2571020606fd9b055044efac740ad7ff382e5e22081beebd2b5",
+      "bytes": 10636,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Game Design & Systems/README.md",
+      "sha256": "2783a6f9bbe3c201cdf8660ce6f222d394ef5e9d26e43cb5228c1d4019e31cd0",
+      "bytes": 1222,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-combat-and-bosses/SKILL.md",
+      "sha256": "ace13df4a7954815b8136ba04a020ae879a103fe388709807c8c515d0ee0422c",
+      "bytes": 2216,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-074"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-combat-and-bosses/references/combat-archetypes-and-boss-sheet.md",
+      "sha256": "de00d0edf071d2b45bb624f4aabe8f455f37bc37f089aff0642af590a9f1d777",
+      "bytes": 849,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-074-REF-1"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-core-loops-and-feel/SKILL.md",
+      "sha256": "5d6b250a6bd610c7678bbe35fafc99d06270880f33969efc983cb82ffd0085ac",
+      "bytes": 2161,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-075"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-core-loops-and-feel/references/game-feel-timing-sheet.md",
+      "sha256": "d5a7efb399e6fc3ca51173d81f08fbe5eb76deba25fc0e8cffb37f6bb55c672f",
+      "bytes": 670,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-075-REF-1"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-gdd-and-playtesting/SKILL.md",
+      "sha256": "7f87c3b18e2a9891734c2554f6bcdb98a2b4cf025f109c52a7a0f15c713e2466",
+      "bytes": 1939,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-076"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-gdd-and-playtesting/references/one-page-gdd-template.md",
+      "sha256": "1a137ff4d068328606873a1afc0adb439bda1dfc9fe610114ee98e897bddeb38",
+      "bytes": 800,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-076-REF-1"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-level-and-encounter-design/SKILL.md",
+      "sha256": "f552a9690daaca71563b73c8494e69b6cdbe821555b7eae1dbacd219d781c9b8",
+      "bytes": 1924,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-077"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-level-and-encounter-design/references/level-design-metrics-and-beats.md",
+      "sha256": "db8ce59fd8104f0e93d480a3131dfc37c76983c4c722953e6fd9d6424385929a",
+      "bytes": 690,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-077-REF-1"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-progression-and-economy/SKILL.md",
+      "sha256": "a8a3473031a767452cd2a2702b96f5f181760e8c5bba2f0900a342901172e539",
+      "bytes": 2050,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-078"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-progression-and-economy/references/economy-and-balance-formulas.md",
+      "sha256": "5060d54682e55c20fd65338f0ac1c8ca1ecc7a542633925b651b0fcfca3f46b1",
+      "bytes": 931,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-078-REF-1"
+    },
+    {
+      "source_path": "Game Design & Systems/ALL_GAMEDESIGN_SKILLS_MASTER_PROMPT.md",
+      "sha256": "4b9af1d173f263909d8956d3a0b4e68b12da269ebcc417dcddcb0c14ac30e2fb",
+      "bytes": 15362,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/README.md",
+      "sha256": "b9f78c9cea76917b5aeeb09816c99f282a95a3bb8633240a39ca617b03d0d8c7",
+      "bytes": 867,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/garden-balcony-and-container-food/SKILL.md",
+      "sha256": "498df58e9128222254b2173c26ca8de31384e7ffade4fb69fca5b413a2ec3ec7",
+      "bytes": 1401,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-079"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/garden-balcony-and-container-food/references/container-size-and-crop-chart.md",
+      "sha256": "d64fa31ad56b17c97f1f7c0c713a8d8d3423d255b6a134189845df82dc5d0fe6",
+      "bytes": 738,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-079-REF-1"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/garden-soil-seasons-and-zones/SKILL.md",
+      "sha256": "65d544dd41a36cdd587e5455690c2adcc74af81216eb77b120948528739efa38",
+      "bytes": 1657,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-080"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/garden-soil-seasons-and-zones/references/soil-compost-and-frost-guide.md",
+      "sha256": "befc80d854de313d05ca3340bc385448f523541735256ec98a44bc380ab332d3",
+      "bytes": 568,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-080-REF-1"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/plants-indoor-diagnosis-and-care/SKILL.md",
+      "sha256": "a3b89cdbc10dadbd80ec64bcd8fae2d95400d36a8d7273dc91002c4ec6abc4a7",
+      "bytes": 2265,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-081"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/plants-indoor-diagnosis-and-care/references/plant-symptom-and-pet-safe-guide.md",
+      "sha256": "02c4bd4a9247b0d2506e4c8d7b1fb6d44e1c5bdd7eb66566226629d82c0e8352",
+      "bytes": 574,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-081-REF-1"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/ALL_GARDENING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "d14e335e785920f58b035f75f14ebacc962a7dc49c4ff450b571f8e76a07a9f0",
+      "bytes": 8055,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/README.md",
+      "sha256": "b3168065de37231e8de869821528693426b665ebe456d608f61f4b58a6ecbec4",
+      "bytes": 929,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/archive-oral-history-interview-craft/SKILL.md",
+      "sha256": "52690420c224caaa2ca5c5388b9124f992e22de73ee56061e2eff9d4b7f0742e",
+      "bytes": 2366,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-082"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/archive-oral-history-interview-craft/references/grandparent-interview-question-bank.md",
+      "sha256": "3750aa581de9474c8fdd8f4a0614273f03cc9a2a270ddc7b35972ca993f12b9f",
+      "bytes": 1061,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-082-REF-1"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/archive-photo-vhs-and-heirloom-preservation/SKILL.md",
+      "sha256": "5b20f76992b2510c85b4a6e14c56d976f42ed751a703d8f3dcc1f40e2c578634",
+      "bytes": 2604,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-083"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/archive-photo-vhs-and-heirloom-preservation/references/archival-scanning-and-naming-specs.md",
+      "sha256": "042f5a03f96c5b3f20af10d6566d203cda559fef04c02895694a9c77c383a509",
+      "bytes": 964,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-083-REF-1"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/genealogy-proof-standard-and-records/SKILL.md",
+      "sha256": "e915eca760509e80d9d699c090c31e34bd6a60b82c94cc482a936e343569b0c4",
+      "bytes": 2504,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-084"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/genealogy-proof-standard-and-records/references/gps-evidence-and-record-strategy.md",
+      "sha256": "9a3cd30efb2b00d9ccc04d2652f3edded93a500bd6b1d16d7697b53743907a60",
+      "bytes": 942,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-084-REF-1"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/ALL_GENEALOGY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "f66642cee71dea708ba6fb9000cc487a0cb48ede11772a4336e8fa9cdafd624f",
+      "bytes": 11355,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/README.md",
+      "sha256": "b79ed6ad3ce9e612e2a5c3d39a069bbd05eb682da74fe3b30b25809d7a4e89a6",
+      "bytes": 924,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-backcountry-safety-and-lnt/SKILL.md",
+      "sha256": "e689b34c41aa12d804e8ef88bbc3bedbc5b895eb86543bd303399e8d28414afb",
+      "bytes": 2775,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-085"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-backcountry-safety-and-lnt/references/weather-wildlife-and-lnt-protocols.md",
+      "sha256": "f8cc29ee3c3cfce8f11db9cdef697892eb623452d8c101838b522b97ecb1891e",
+      "bytes": 893,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-085-REF-1"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-layering-sleep-systems-and-gear/SKILL.md",
+      "sha256": "8e31699a66d8512f63dcc29c6a4b5643b486fab8178389fb5af0800cfb3bffa2",
+      "bytes": 2199,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-086"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-layering-sleep-systems-and-gear/references/layering-and-rvalue-chart.md",
+      "sha256": "cb1cdc5dec4aba90256172c12437998003f4d3e6765b9e2f1cefa4303e8569f2",
+      "bytes": 818,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-086-REF-1"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-trip-planning-pacing-and-nav/SKILL.md",
+      "sha256": "83c9c589e84599f3be2625e80494f882cd788368e781865a7ebb5a9ef47e8b13",
+      "bytes": 2176,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-087"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-trip-planning-pacing-and-nav/references/naismith-pacing-and-turnaround-rules.md",
+      "sha256": "ba2eb6b1d2d7e9ec525f2a600a8226bd187b24f2b2e257e8526225e24357f1f1",
+      "bytes": 894,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-087-REF-1"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/ALL_OUTDOOR_SKILLS_MASTER_PROMPT.md",
+      "sha256": "8a2b0da421298b8625f651fabf0d5ba740086ef9ffec168714ac1664866a1e33",
+      "bytes": 10646,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/README.md",
+      "sha256": "17fbd906eef816e95ac98fc35fa6776b7d09217d6e62436aa5875731d785777b",
+      "bytes": 1006,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-auto-diagnostics-and-care/SKILL.md",
+      "sha256": "1c904ccd12597bfb3f080d68f8f201e919a969681449f4a39cd86b955b5d6c0d",
+      "bytes": 1945,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-088"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-auto-diagnostics-and-care/references/auto-care-and-obd-guide.md",
+      "sha256": "59b87b4ce5b660d6311843287db7678e6cba3190b4b13a9864d04d32708014b0",
+      "bytes": 767,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-088-REF-1"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-home-maintenance-and-repair/SKILL.md",
+      "sha256": "2917690321fd4e8d61f49f6b66076b22b0be927c524b1eedccd2f231e654f0c7",
+      "bytes": 1775,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-089"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-home-maintenance-and-repair/references/seasonal-home-maintenance-checklist.md",
+      "sha256": "d08f95d6bd2331345d5c4a4b1d893ab893791b2a5dbd6a9254e6393768c517a2",
+      "bytes": 610,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-089-REF-1"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-home-tech-and-wifi-fixes/SKILL.md",
+      "sha256": "f1e48f1e121b437d689480529ab4c2ef371578006992e516b9a0b57518928b5a",
+      "bytes": 1925,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-090"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-home-tech-and-wifi-fixes/references/tech-triage-quick-fixes.md",
+      "sha256": "ea5e79dd98af58e77388c5cc226e553c8e2da7a8a05287361e525e572d4550b6",
+      "bytes": 640,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-090-REF-1"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-safety-and-pro-boundaries/SKILL.md",
+      "sha256": "ddc81eea47d8c37e4dd1a985fee23e456da45a466ba35df8d35471928dc185ae",
+      "bytes": 2208,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-091"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/diy-safety-and-pro-boundaries/references/diy-vs-pro-decision-table.md",
+      "sha256": "c76ea11ae4b461cea8fb51bc256f26ed13dd4339f12945658122f430ca77fb56",
+      "bytes": 749,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-091-REF-1"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/ALL_DIY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "1f758d2fa0320ca990d6919ab317505cb52aff2ba6c838534f2603cdf880a22b",
+      "bytes": 11598,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/README.md",
+      "sha256": "df56e357bd4265dff3b85473cbc6241f6bad8d1e657f49198df100e6cd06cae2",
+      "bytes": 918,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/home-decluttering-and-storage-systems/SKILL.md",
+      "sha256": "bf78f27b0b302ceb7b4d07ed824700e35894ddef4e8b0538808394575aed45f4",
+      "bytes": 1633,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-092"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/home-decluttering-and-storage-systems/references/no-mess-declutter-workflow.md",
+      "sha256": "b33fa3c6cd86c2f6d66d1d4dbd16f823d45342108c6606124e9f95bff74dc58a",
+      "bytes": 724,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-092-REF-1"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/interior-layout-clearances-and-zoning/SKILL.md",
+      "sha256": "39c048b1874dcc011094b2b52022986fe62778abe6181b29f308d1e0d7f5c32b",
+      "bytes": 1839,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-093"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/interior-layout-clearances-and-zoning/references/ergonomic-clearance-standards.md",
+      "sha256": "9464679236709e608f0bce8025f6921a3cfbacab52444d46672837e7fd365044",
+      "bytes": 1008,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-093-REF-1"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/interior-lighting-color-and-renter-upgrades/SKILL.md",
+      "sha256": "b0d7c29bdfdcc60e5aed1b3e1d705ad31083d2daf7b27b4f2b03c4e399721ea7",
+      "bytes": 1778,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-094"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/interior-lighting-color-and-renter-upgrades/references/lighting-kelvin-and-palette-guide.md",
+      "sha256": "60e9823a6218aeca547d960f9a2e3b7cb27d5b14aed879b4c448d569866cf0af",
+      "bytes": 855,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-094-REF-1"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/ALL_INTERIOR_SKILLS_MASTER_PROMPT.md",
+      "sha256": "7367d334933bc9983bb867591652c567a0e0cf14b28eb3e6b157f819a682062f",
+      "bytes": 8739,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/README.md",
+      "sha256": "dd5055e2ccaedab311a49e52f224a9723bf8a37cc260afb44393734f81217a5c",
+      "bytes": 925,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/invest-index-portfolios-and-fee-drag/SKILL.md",
+      "sha256": "dc061aa9ca77b4b62b751d56166d6a097044a7aeb5a7be1b3efe82af05812fa9",
+      "bytes": 2127,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-095"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/invest-index-portfolios-and-fee-drag/references/asset-allocation-and-fiduciary-vetting.md",
+      "sha256": "8212f374ca2493b478d01d98006b452fecd56d060c932784dcc507c125fc2bce",
+      "bytes": 828,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-095-REF-1"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/invest-tax-advantaged-order-and-accounts/SKILL.md",
+      "sha256": "290a1e676ca5dc6a0a864692c2275a4d2fd79b0514f4fc5077c671edf2e4203a",
+      "bytes": 2578,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-096"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/invest-tax-advantaged-order-and-accounts/references/account-priority-and-roth-vs-trad.md",
+      "sha256": "661e87bc211bda632394bd964346239d7f437d41e972374033d51fc51369125f",
+      "bytes": 1132,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-096-REF-1"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/retire-withdrawal-math-and-risk/SKILL.md",
+      "sha256": "68061f0ad22470834328864e754b1fcaf0b63239a15a68430ab3639e587a6899",
+      "bytes": 1986,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-097"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/retire-withdrawal-math-and-risk/references/withdrawal-guardrails-and-sequence-risk.md",
+      "sha256": "376269eaa6011eafda995c0bd7ec4d67cd55dc9becb3a6b51c356cd0a1463d79",
+      "bytes": 867,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-097-REF-1"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/ALL_INVESTING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "1a248a46ca41eef9bd108768247f136c7abd75a091b70b56da1cb83cee63ba85",
+      "bytes": 10419,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Language Learning & Translation/README.md",
+      "sha256": "20e4805a4643cba32bfe97ac3c9c885cff47489fc0a9bba278ba365085b9fd39",
+      "bytes": 923,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-grammar-in-context-and-pronunciation/SKILL.md",
+      "sha256": "a0cb4964da1c53d56ab7f5c6897091e17d5f5d0ba7d0e3b34a70a8c22a45d52c",
+      "bytes": 1630,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-098"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-grammar-in-context-and-pronunciation/references/grammar-contrast-and-phonetics.md",
+      "sha256": "735651cc62c192cc6773d995b62a2bc0570d4254f80e552c5c3f836695ef34f0",
+      "bytes": 668,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-098-REF-1"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-nuance-translation-and-localization/SKILL.md",
+      "sha256": "8afd5bcb045e141fc74413883f46640f5808a122eec843141d0569bc55fc3db9",
+      "bytes": 1910,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-099"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-nuance-translation-and-localization/references/register-and-localization-guide.md",
+      "sha256": "74cfc585b726babf39d7952a4485fc3534dfacef569a8af146968d646d687a61",
+      "bytes": 623,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-099-REF-1"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-rapid-fluency-coach/SKILL.md",
+      "sha256": "436c60bdc307f0059d5942c766279a5cdd5c13b9eca87b77a06a68a29a73319f",
+      "bytes": 2016,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-100"
+    },
+    {
+      "source_path": "Language Learning & Translation/lang-rapid-fluency-coach/references/fluency-sprints-and-anki-cards.md",
+      "sha256": "439d112454884efd93b365e391f927983f994b7e5d82b56b335bb9fdcab18cdd",
+      "bytes": 584,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-100-REF-1"
+    },
+    {
+      "source_path": "Language Learning & Translation/ALL_LANGUAGE_SKILLS_MASTER_PROMPT.md",
+      "sha256": "19be56ca69c9e0496651af4d25af0d8c89a0121ddc72f6bc525366801635f10c",
+      "bytes": 8305,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/README.md",
+      "sha256": "c7468df92dbee18c9b932d441875c6f7025e882ac5c44b3e0b544f1d7d1dafd7",
+      "bytes": 960,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-billing-eob-and-insurance-appeals/SKILL.md",
+      "sha256": "b858f867b83ac29f6f06e771aaf82e434522cbef964f8601f3b6a8d88a50238b",
+      "bytes": 2210,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-101"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-billing-eob-and-insurance-appeals/references/billing-audit-and-appeal-scripts.md",
+      "sha256": "a9bd1f1ce35f06875552ddc16d567fe07c7258bad930d8acb5768bc92d644831",
+      "bytes": 746,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-101-REF-1"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-doctor-visit-prep-and-timelines/SKILL.md",
+      "sha256": "6bec505183c767e891e602e7f8562db42f2531941f5e1c693c8fdec59b67fe80",
+      "bytes": 1799,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-102"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-doctor-visit-prep-and-timelines/references/doctor-visit-one-pager.md",
+      "sha256": "e78c97bfc2e4acb2526a8e2881c299bd691bd0faa540f27392dd39295ea600b5",
+      "bytes": 673,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-102-REF-1"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-labs-records-and-questions/SKILL.md",
+      "sha256": "64ca9b6c4a922690d5e58ed281f4a0187773770a1af3275e3e4f1476adee6a1e",
+      "bytes": 1710,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-103"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/health-labs-records-and-questions/references/common-medical-jargon-decoder.md",
+      "sha256": "81c3e39352b56ecefe3df3b66551d7b86afbaac8f6d78df49cf88c6c99518621",
+      "bytes": 633,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-103-REF-1"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/ALL_HEALTHCARE_SKILLS_MASTER_PROMPT.md",
+      "sha256": "a5a4833c1da2fe6dab6d4170fd0eb459f396c4b9bf0e10dfc8cfc5f2cc4c6d34",
+      "bytes": 8644,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/README.md",
+      "sha256": "1e3eb11f3cddb3ecdc596fa3fd210a8583e4553611a6424a7c6cf7d6156753af",
+      "bytes": 1002,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/audio-daw-mixing-and-mastering/SKILL.md",
+      "sha256": "7823572d03d2f095a330b05c83ab7e858545a8f4dbb69cba060f74781e3e0b79",
+      "bytes": 2087,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-104"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/audio-daw-mixing-and-mastering/references/eq-frequency-map-and-loudness.md",
+      "sha256": "539ddcce083d887c60efa4ab7a1d38aeebcaff50846b7954b89bbbd5a614d743",
+      "bytes": 766,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-104-REF-1"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-songwriting-melody-and-lyrics/SKILL.md",
+      "sha256": "c75ae12ce6d4081594197ce24f46500320912b43b25c28b8e9cce03dd94985d4",
+      "bytes": 1710,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-105"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-songwriting-melody-and-lyrics/references/song-structure-and-prosody.md",
+      "sha256": "3c6a3c2262ca423afd765a92b1c4230557c27dc877fb26ae02066632acacfc88",
+      "bytes": 608,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-105-REF-1"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-sound-design-and-arrangement/SKILL.md",
+      "sha256": "edb8fafd70e2ae30661981445b95390d08653139bf639e0c89eb5cb3c4f4e019",
+      "bytes": 1417,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-106"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-sound-design-and-arrangement/references/arrangement-checklist.md",
+      "sha256": "f09f1149783a9dafc520349ad7af459f3b75e98a9f335879977e3695d66a2e32",
+      "bytes": 445,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-106-REF-1"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-theory-chords-and-moods/SKILL.md",
+      "sha256": "702e115940d38989c41dcdfd3cb20ac6bdf179bfb6a016034bff10c02f1dbd94",
+      "bytes": 2136,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-107"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-theory-chords-and-moods/references/chord-progressions-by-mood.md",
+      "sha256": "95fae234827e45d3476a956adff3a6b11a1506fbfb2c81092aebb1d1e6ccb501",
+      "bytes": 655,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-107-REF-1"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/ALL_MUSIC_SKILLS_MASTER_PROMPT.md",
+      "sha256": "7e8b30156567cf4648f3da6d7bece084a202464a0097d026bc272e714d58dd28",
+      "bytes": 10822,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/README.md",
+      "sha256": "911c6cb67e6476d144f2df6d7b28ca0543b6debddd8a688136d8b24b8b14a043",
+      "bytes": 925,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-co-regulation-and-boundaries/SKILL.md",
+      "sha256": "4ceb19b7a06bcffa4ec353956aa5d91a1713e5c59bd3906a2b2b498d0fc2e5f7",
+      "bytes": 2280,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-108"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-co-regulation-and-boundaries/references/age-stage-scripts-and-consequences.md",
+      "sha256": "70da6751b64d4cf8ae8d2280c0be50fc13694bbff9027ba230408ec2b0c8ea08",
+      "bytes": 923,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-108-REF-1"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-daily-routines-food-and-chores/SKILL.md",
+      "sha256": "bdaa1a572b4aee32499662546a4f37ce285c34686a070cd88a283878735278df",
+      "bytes": 2131,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-109"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-daily-routines-food-and-chores/references/morning-bedtime-and-mealtime-systems.md",
+      "sha256": "44e299b9531f4a546b4d25cb68426343089c954bf477e0000bd68a37d4678193",
+      "bytes": 776,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-109-REF-1"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-screens-school-and-digital-safety/SKILL.md",
+      "sha256": "d22ac418614eae9c8d721745a363c3fdf1975ddf20ba0d36c78844a1a2cd296c",
+      "bytes": 2077,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-110"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/parenting-screens-school-and-digital-safety/references/family-tech-agreement-and-study-habits.md",
+      "sha256": "8b6ed3f6b24452692bee7816fc9207f7323e05a19d678f161c5b4049afaae525",
+      "bytes": 891,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-110-REF-1"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/ALL_PARENTING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "754204b04871271b3b9479141d7be293c251ebb003f7a80cec6ed8e25d1bd867",
+      "bytes": 10011,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/README.md",
+      "sha256": "ab48bc425dd9cb360b195bb295aa304a9cdde3a72df2e14abc6fe20f88f129d9",
+      "bytes": 1024,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-budgeting-and-cashflow/SKILL.md",
+      "sha256": "70dd2420b20dc36908e65497444bef0d7327fa59a8e2a564e78425391759faf6",
+      "bytes": 2191,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-111"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-budgeting-and-cashflow/references/budgeting-templates-and-runway.md",
+      "sha256": "f48a01fbf93d9d3a0cbd56d982f468d8c7837880bebb287bf5f64c2fa2710243",
+      "bytes": 662,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-111-REF-1"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-debt-and-credit-strategy/SKILL.md",
+      "sha256": "68a72649d2bb474109720c196bcca064d4ad73625043bd51b02e363553bf43ec",
+      "bytes": 1735,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-112"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-debt-and-credit-strategy/references/debt-payoff-and-credit-guide.md",
+      "sha256": "38c26b9b5a1c6cdf19ba2d1038f49b32be19fc027554e1960202a7374dafc689",
+      "bytes": 688,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-112-REF-1"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-major-purchases-and-tco/SKILL.md",
+      "sha256": "f41fbadf5b6fe67d5beae3f095032fba8aabd17f51867bb3ca54ff7bcad22a19",
+      "bytes": 1763,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-113"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-major-purchases-and-tco/references/tco-checklists.md",
+      "sha256": "009dbb3f5095d4860516986e95c763153583e049f2cb1b1d1ff54f45812be3c7",
+      "bytes": 563,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-113-REF-1"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-scam-and-predatory-defense/SKILL.md",
+      "sha256": "c1c6bcbbcf666688e059289fee328025cec3dfd51f0d9ff2d604d2dd0b8e570c",
+      "bytes": 1820,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-114"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-scam-and-predatory-defense/references/scam-response-playbook.md",
+      "sha256": "451084649d245096e585396c8a6bc5ab04f84b8ad7df60d794594fe0315eef23",
+      "bytes": 657,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-114-REF-1"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/ALL_FINANCE_SKILLS_MASTER_PROMPT.md",
+      "sha256": "1761707a9fbd12e543f03f084fb4c6fe343123cfea62df24f35667268e65898b",
+      "bytes": 11056,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/README.md",
+      "sha256": "99dac3322fbae4663fea77f6caa03b5ae8b872c287d5b6c35dbc8074c7f410df",
+      "bytes": 860,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-capture-distill-and-retrieval/SKILL.md",
+      "sha256": "14268361ee542b48659c18601e1b6d363d1022e4a87ee577e298dfc1fc0afe58",
+      "bytes": 2087,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-115"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-capture-distill-and-retrieval/references/para-vs-zettelkasten-guide.md",
+      "sha256": "bbf28c28002e1d0aeeb469250d6d0c17466aee6ba0e0c03dbd010ef6dcad5a98",
+      "bytes": 810,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-115-REF-1"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-markdown-vaults-and-future-proofing/SKILL.md",
+      "sha256": "6735b8f7930af8dfb4d81b76f336b42d4ddb786c85947731480fd51f92b8a46b",
+      "bytes": 1849,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-116"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-markdown-vaults-and-future-proofing/references/plain-markdown-vault-architecture.md",
+      "sha256": "22db37b7f675def2f51029320dee3d68616ae89828b96cac6d5ede6447d9eddf",
+      "bytes": 571,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-116-REF-1"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-meeting-notes-and-weekly-reviews/SKILL.md",
+      "sha256": "bc507fddb7456e0bfaa09f9187a6e3501bb01b2162c50ef7bd761df0a9aba423",
+      "bytes": 1749,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-117"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/pkm-meeting-notes-and-weekly-reviews/references/meeting-extraction-and-review-loop.md",
+      "sha256": "680782f98ab1524bbbd185e6b082f619ed7a90e9522739f36b670c8b00700d38",
+      "bytes": 676,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-117-REF-1"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/ALL_PKM_SKILLS_MASTER_PROMPT.md",
+      "sha256": "ebb527c4cecaea3f68d1cfe2e3971eb40ac583ba3889a7f9db882e8cdc933bd7",
+      "bytes": 8631,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/README.md",
+      "sha256": "989639d79b1922b58330c1f04388c58b911c837ce5efa1330dcf5f97a9236139",
+      "bytes": 905,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-321-backups-and-digital-cleanup/SKILL.md",
+      "sha256": "da7e159838657a16ed3291f462ef5ed9c7d06161a4ffbd994638276b8f649a1f",
+      "bytes": 2062,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-118"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-321-backups-and-digital-cleanup/references/backup-and-device-wipe-guide.md",
+      "sha256": "ebb4fda6cbd8849bf61b79a2f263ac97039f88ef34a720095b047527c040c605",
+      "bytes": 895,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-118-REF-1"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-accounts-passkeys-and-2fa/SKILL.md",
+      "sha256": "37f532f711c38255e8766b53f682c89cf69f05eb70d488180f47ea40c27a139c",
+      "bytes": 2038,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-119"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-accounts-passkeys-and-2fa/references/account-hardening-checklist.md",
+      "sha256": "b66a9368f359ea22dd1bc3a6646372cb67303d9949e56c7b803b8e1cbb27040c",
+      "bytes": 1025,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-119-REF-1"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-scams-deepfakes-and-data-brokers/SKILL.md",
+      "sha256": "75e1997fb9a2057ca32a47539f2f0dad64ab8bc5eb5dad77fc4abd36b4725238",
+      "bytes": 2216,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-120"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/privacy-scams-deepfakes-and-data-brokers/references/scam-and-deepfake-defense.md",
+      "sha256": "d8e7da0f025537880823e976cd81a0fe912bc58120785d26c9868c490ee9554a",
+      "bytes": 1014,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-120-REF-1"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/ALL_PRIVACY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "bf9bca9f7d7485673475ab23905d74adfd5c48e66fd2056ed7fe624713c4a6c2",
+      "bytes": 10143,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/README.md",
+      "sha256": "57ce936e18d3a5fd4a96a3a552f94f848a33624d14e757ae1f8021bffc96b5b7",
+      "bytes": 849,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/garment-fabric-literacy-and-stain-care/SKILL.md",
+      "sha256": "ce5074a6acdfd2b30dd80c2673ba1b01a3cf538c8b26c34d7b392d8090663217",
+      "bytes": 2228,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-121"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/garment-fabric-literacy-and-stain-care/references/stain-chemistry-and-care-symbols.md",
+      "sha256": "3f29fc07eebad5cf3f6ba40d1511548bdbc8122b45d06f818b4c7294f6f52bb6",
+      "bytes": 1269,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-121-REF-1"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/style-capsule-wardrobe-and-color-harmony/SKILL.md",
+      "sha256": "c9f6f32782a0a31323e7d98f2b0391f1a60e3cfefa888b6bad559d180e5a7647",
+      "bytes": 1688,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-122"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/style-capsule-wardrobe-and-color-harmony/references/capsule-pairing-and-dress-codes.md",
+      "sha256": "f8da826276c29d641715b7a21b18171ca292aa21724a3e269a575954a1a7cc58",
+      "bytes": 1084,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-122-REF-1"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/style-fit-tailoring-and-proportions/SKILL.md",
+      "sha256": "d6a406b90c393962524e2a65ed2e6c4f22595584d2a8584129cf9cd081c1bc1a",
+      "bytes": 1877,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-123"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/style-fit-tailoring-and-proportions/references/fit-and-tailoring-matrix.md",
+      "sha256": "198a6101b6f9f2dc51e051b55b3dc378fb58609903be6ede11791bd816c3a1a2",
+      "bytes": 866,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-123-REF-1"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/ALL_STYLE_SKILLS_MASTER_PROMPT.md",
+      "sha256": "b8f72999e2abaaa082a96eaf103cbb2d33e19a2d993c195ff4c691d7f544c861",
+      "bytes": 9909,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/README.md",
+      "sha256": "a18dcb7e6dd51715399556ba969c1fbf872610a4699136e52252479aa9fd7d01",
+      "bytes": 920,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-enrichment-and-behavior-triage/SKILL.md",
+      "sha256": "2336acffd5a572af8cd67af11378885976eb6b89b18d5356a37221a7fb12d670",
+      "bytes": 1796,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-124"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-enrichment-and-behavior-triage/references/enrichment-and-body-language-guide.md",
+      "sha256": "8bfa9eb0d682193e303660e3f9e866951b1e949705d297d156fccce2ce5c281d",
+      "bytes": 566,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-124-REF-1"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-positive-training-and-habits/SKILL.md",
+      "sha256": "8c83eb15be224a681ddd90687f8cd83cbc64f9903f2389e09896c0d2003597d2",
+      "bytes": 2036,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-125"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-positive-training-and-habits/references/training-and-intro-protocols.md",
+      "sha256": "ef631728dd2ce5120985b242ee60619c5e221ff2780328f2edb9594085fb85f8",
+      "bytes": 597,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-125-REF-1"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-safety-toxins-and-vet-triage/SKILL.md",
+      "sha256": "d0b30e2ce271d7c5bf1862803b6dc10dfe969a33494460f0d0ebe4b4666fb46f",
+      "bytes": 2345,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-126"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/pet-safety-toxins-and-vet-triage/references/pet-emergency-and-toxin-card.md",
+      "sha256": "090725960d958ea000add0683f9aaf70b985b0af43582c2bbd2f450f1bc359c8",
+      "bytes": 488,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-126-REF-1"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/ALL_PETS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "5d04985639d76801349fedac2daa31bc58e6cdcb9bc4e1701ae66d0ad38c3204",
+      "bytes": 8687,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/README.md",
+      "sha256": "10ca377a9bbe430e21a9c93f7b91624734ae8ae6b7b8ff2267ec32ec689ee34b",
+      "bytes": 831,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/photo-exposure-lighting-and-composition/SKILL.md",
+      "sha256": "cb16f6b1091f289d86fb9142cdd5aa0beb0e287c227c7c24fba5d818583c6a75",
+      "bytes": 2075,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-127"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/photo-exposure-lighting-and-composition/references/exposure-and-lighting-quick-card.md",
+      "sha256": "8a9ee14685bcb8d270a2d178ebbed9897a1f41b4d3902c3de12fa009ecdd49df",
+      "bytes": 609,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-127-REF-1"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/video-editing-pacing-and-color-grading/SKILL.md",
+      "sha256": "3ebdb35665630a210a411748c26148d193375a072e9ada75de77aa19a8aa36e7",
+      "bytes": 1962,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-128"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/video-editing-pacing-and-color-grading/references/export-and-grading-cheat-sheet.md",
+      "sha256": "2dc6c86fd95a49e4ee54d97d46e7e238fdf114bb1a550817bbe79376d6b5e940",
+      "bytes": 555,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-128-REF-1"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/video-shooting-audio-and-lighting/SKILL.md",
+      "sha256": "05127402e42743ce727bdca24c05c11e195dd4e5b86f4b14dba6f41b62a3d673",
+      "bytes": 1757,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-129"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/video-shooting-audio-and-lighting/references/filming-prep-checklist.md",
+      "sha256": "6104c090dc8c3519c1e8021a36bd66a407f0f75d8acc9f6138f13fc861595991",
+      "bytes": 573,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-129-REF-1"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/ALL_PHOTOVIDEO_SKILLS_MASTER_PROMPT.md",
+      "sha256": "0e5647d4bba039e441c5b1fd065d7ab93b373345f96d0cca3cfe99707ffb83c6",
+      "bytes": 8412,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/README.md",
+      "sha256": "55081a77867d12b0b1e232fbd55b4f358e7a254f23b4ab72033ef84ec375c293",
+      "bytes": 839,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-crisp-prds-and-thin-slicing/SKILL.md",
+      "sha256": "c3e80a5585c22a5885d2f7956e6379fd34a1f75123d79106b42d4067455ec01b",
+      "bytes": 1778,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-130"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-crisp-prds-and-thin-slicing/references/one-page-prd-and-mvp-slicing.md",
+      "sha256": "d9e9043c16f930ff40800ba1d06a77932280fbb6d602560d18de322994dbdb55",
+      "bytes": 895,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-130-REF-1"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-execution-risks-and-retros/SKILL.md",
+      "sha256": "7db8a950ac3f041e5c70c228792bb8c0e4e5a58a93bfe4e873ed3f7d2010d863",
+      "bytes": 1747,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-131"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-execution-risks-and-retros/references/raid-logs-and-blameless-retros.md",
+      "sha256": "2559cc635980251a8f61c2c17bc750ec9a7850d993ac5f6b54d00eb8f997f736",
+      "bytes": 855,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-131-REF-1"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-prioritization-and-roadmaps/SKILL.md",
+      "sha256": "ab841b50cdd91f9e3025ebe6c5c896593919e285e17bdadb94f675043a0de0f5",
+      "bytes": 1876,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-132"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-prioritization-and-roadmaps/references/rice-wsjf-and-stakeholder-alignment.md",
+      "sha256": "064a1463024e4a0be97c8ead54879f000084a8da54fabd0cc00d17e145b10243",
+      "bytes": 784,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-132-REF-1"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/ALL_PM_SKILLS_MASTER_PROMPT.md",
+      "sha256": "755b1ae1a0ad93b44644a2728d759245d4bc1e2fe9021dbc7b333265cec45392",
+      "bytes": 8790,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/README.md",
+      "sha256": "daff1ee9b943f32c725b5cc4e15a40cb95ae94b1fbf0b5a8669d45c15559d02d",
+      "bytes": 883,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-delivery-pacing-and-stage-presence/SKILL.md",
+      "sha256": "8af00d5ac47b1a995ae33e96503289ddb73e2d7b700ec7e350aaf380dfa661af",
+      "bytes": 2074,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-133"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-delivery-pacing-and-stage-presence/references/spoken-cadence-and-rehearsal-drills.md",
+      "sha256": "0fee5fcfb93034f0fe876d8ef9cf0c1590ac472a78265b56a4268934d8ef7bfa",
+      "bytes": 848,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-133-REF-1"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-narrative-and-slide-architecture/SKILL.md",
+      "sha256": "ddb2a17424b3853ddd89142fb9fab5e28520af13821bb5c30ca290b70c11fabc",
+      "bytes": 2039,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-134"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-narrative-and-slide-architecture/references/assertion-evidence-slide-patterns.md",
+      "sha256": "43f48009230de394b690a3d62d653963109927705839e01d202f9e5397948ce7",
+      "bytes": 858,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-134-REF-1"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-qa-pitching-and-tough-rooms/SKILL.md",
+      "sha256": "ec093b3172bb0b024bd46b9095d9a8e40f509e24b73706deccea73b06282e62f",
+      "bytes": 2100,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-135"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/speaking-qa-pitching-and-tough-rooms/references/qa-bridging-and-objection-matrix.md",
+      "sha256": "1828e725407bab90ac7c00542b227afb67eb0ca51e352c1a36cfec0909fe4613",
+      "bytes": 745,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-135-REF-1"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/ALL_SPEAKING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "d77b4b770fa6f1d4d4ba9ee1d7785af10bab885e0ea6fc9f53783c0e33f8dc6d",
+      "bytes": 9585,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/README.md",
+      "sha256": "ff7ff824ebafc05321897b972253441989b207df33a22058e7a728ea10b65ac8",
+      "bytes": 876,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/housing-hidden-costs-and-offers/SKILL.md",
+      "sha256": "f2ac609ea1d4bb0d595de47f73a7adc5717a087c3d07bfc1150fbcf597171e1b",
+      "bytes": 1606,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-136"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/housing-hidden-costs-and-offers/references/housing-cost-audit-questions.md",
+      "sha256": "249a566d6db391bac97008568a4ddef0c5e80e3afb222acdab375ca1c5bc5751",
+      "bytes": 612,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-136-REF-1"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/housing-tour-and-inspection-checklist/SKILL.md",
+      "sha256": "7def5857450f3180c251205011f6eeff68db057205c388d132d25799dbaff0a0",
+      "bytes": 2130,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-137"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/housing-tour-and-inspection-checklist/references/tour-scorecard.md",
+      "sha256": "069671480dcaea4040510560274b35e1164939dfa90dcf7b04416f913a5f39b6",
+      "bytes": 550,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-137-REF-1"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/moving-30day-logistics-and-setup/SKILL.md",
+      "sha256": "91da90e320b25eceb7987a9a57625a46aba5497d4d13dedd52b97ea8f0a824ec",
+      "bytes": 1864,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-138"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/moving-30day-logistics-and-setup/references/moving-address-and-utility-checklist.md",
+      "sha256": "a59688361aeb8870115b509d0dda634d91452f399f0653593d23ccb1a73cc216",
+      "bytes": 636,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-138-REF-1"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/ALL_HOUSING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "bd203a4b302343d7dcd959b2594bd57d6ef8682c556b666fd0af574b9c4357ed",
+      "bytes": 8252,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/README.md",
+      "sha256": "92d1925aa55a5ccc6e49f817564e66cd03fcf47191be3bcae027983a16aa714c",
+      "bytes": 3364,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-core-methodology/SKILL.md",
+      "sha256": "3dd9722803fc3704f911b5c84605cff5a475c0a7e950905909e30d1f3054897f",
+      "bytes": 4498,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-139"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-core-methodology/references/search-operators-and-sift-checklist.md",
+      "sha256": "21d3b121c1de675e43901bbb837db3f5771469ecaa610ac837260b6233bca686",
+      "bytes": 1899,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-139-REF-1"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-fandom-and-wikis/SKILL.md",
+      "sha256": "018724c506243a060bd29a8bdafeab55eff66206b4160dfd7ea1924640fb5000",
+      "bytes": 4034,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-140"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-fandom-and-wikis/references/wiki-verification-and-canon-tiers.md",
+      "sha256": "52981e51381d2cfd63e224b73671c4cd04a6bebb88fe0d7141a2e4be00d95768",
+      "bytes": 2266,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-140-REF-1"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-pinterest-and-visual-sources/SKILL.md",
+      "sha256": "0623448ae0701a3c183cf72a0eb30fe0b60c7d46e2b9f77357be37732c9ea80b",
+      "bytes": 4318,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-141"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-pinterest-and-visual-sources/references/visual-research-platforms-and-ai-slop-guide.md",
+      "sha256": "48aa7ab71a2cda496a5520a95317ca7dff0aec2e33c69a55c62ef121008d75bb",
+      "bytes": 2656,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-141-REF-1"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-reddit-forensics/SKILL.md",
+      "sha256": "121ce7c71af9d3f41bde97704c7b8123bdf13ceb3aca0850b595a826d061d7ae",
+      "bytes": 5765,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-142"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-reddit-forensics/references/reddit-comment-classification-guide.md",
+      "sha256": "f295ae35e26e091eaa771a1ea745f15dbb08b5d654144cb09f048fcb4ef844a6",
+      "bytes": 3354,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-142-REF-1"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-synthesis-and-briefs/SKILL.md",
+      "sha256": "578fde438be62e1905eef3be5257ee4ba1ab1ed5216aea46f9b1edd18b1d64e8",
+      "bytes": 3867,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-143"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-synthesis-and-briefs/references/research-brief-templates-and-cross-ai-guide.md",
+      "sha256": "a26524ec74cf297c9547a2372e97a2880c2fb5f9894dfad2cc42449837791861",
+      "bytes": 3978,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-143-REF-1"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/ALL_RESEARCH_SKILLS_MASTER_PROMPT.md",
+      "sha256": "2fc414739e977f0febe2c96a18852c4944c6c39bf40ca160955058fa9d6a61d6",
+      "bytes": 37853,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Roleplay/README.md",
+      "sha256": "785889469a6127ba8058a2117e4a2b7349007abf569013b057c0e4c2fbfe44e6",
+      "bytes": 3835,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Roleplay/roleplay-agency-and-world/SKILL.md",
+      "sha256": "35e888f23c68811bd0b9bd9eaf2a8251e1675667a1b4072467b21341c46f0d86",
+      "bytes": 4955,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-144"
+    },
+    {
+      "source_path": "Roleplay/roleplay-agency-and-world/references/npc-autonomy-and-friction-rules.md",
+      "sha256": "7a37a71e780377463ad94eabe910739c04f307531c8fd210f4120b9b802089d0",
+      "bytes": 2688,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-144-REF-1"
+    },
+    {
+      "source_path": "Roleplay/roleplay-cross-model-engine/SKILL.md",
+      "sha256": "b3f22882f459bb9edbef6d332f7e457de844e9c81d7ea6fe38bb99c308fd5972",
+      "bytes": 5426,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-145"
+    },
+    {
+      "source_path": "Roleplay/roleplay-cross-model-engine/references/model-tuning-and-reddit-research-report.md",
+      "sha256": "28663d6e785cf93b0d469a36e78b7dc1f688df29f9f2893c0ed5326a0d86da00",
+      "bytes": 5709,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-145-REF-1"
+    },
+    {
+      "source_path": "Roleplay/roleplay-game-master/SKILL.md",
+      "sha256": "512eb1dfff84bc59c4c005e8e5fab686098653f69ce3b75343a101cb56db4864",
+      "bytes": 3983,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-146"
+    },
+    {
+      "source_path": "Roleplay/roleplay-game-master/references/gm-toolkit-and-ooc-commands.md",
+      "sha256": "a1bcbe74034a3df34ec7ccc56988e41dab52942f7841a5c07c36623de252175c",
+      "bytes": 2412,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-146-REF-1"
+    },
+    {
+      "source_path": "Roleplay/roleplay-memory-engine/SKILL.md",
+      "sha256": "38a6f340259fe1719620586502c40336d87f1551bd4e9dc5a1f24393f066f262",
+      "bytes": 5611,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-147"
+    },
+    {
+      "source_path": "Roleplay/roleplay-memory-engine/references/memory-templates-and-protocols.md",
+      "sha256": "b7aa46f010b5fe03774f36a45e965ce129cc31e7fa08b6bfe4d9a2ad00165b1f",
+      "bytes": 3299,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-147-REF-1"
+    },
+    {
+      "source_path": "Roleplay/roleplay-storytelling-prose/SKILL.md",
+      "sha256": "a9510caa361142c8015b0f3ec9c0e272f76b09db15bfa68eff9a6fd98d952b65",
+      "bytes": 5594,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-148"
+    },
+    {
+      "source_path": "Roleplay/roleplay-storytelling-prose/references/prose-craft-and-anti-slop-guide.md",
+      "sha256": "157a62eea7c4c0b60f6b2b6b03b1606e3675dca0f04bad00b7b870946298ddd3",
+      "bytes": 2792,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-148-REF-1"
+    },
+    {
+      "source_path": "Roleplay/roleplay-memory-engine SKILL.md (Updated for Gemini App).md",
+      "sha256": "4378aa80347b8a64e7a95a0814e3935be3f17aac3315d3fe6eead41b326e9b4a",
+      "bytes": 4775,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_extra"
+    },
+    {
+      "source_path": "Roleplay/roleplay_memory_engine_updated_SKILL.md",
+      "sha256": "592b0ebd0b19ca9e4b61fde659f8f7a9ec347d56a81486554874a230bbb5f77b",
+      "bytes": 4630,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_extra"
+    },
+    {
+      "source_path": "Roleplay/ALL_ROLEPLAY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "b30011e6920febbf52b678de2cfd4bb87ebcd8378f2316bad698fe1a81c8babb",
+      "bytes": 43595,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/README.md",
+      "sha256": "7a0272931d05c86db365712a23c892f81f3421c4d2f9d9cb86a144e37e3196c2",
+      "bytes": 892,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-car-deals-otd-and-inspections/SKILL.md",
+      "sha256": "a78539c8c6e62a2f3835e70ee99370042aaed079b9277bba49eba2afd4b5bb9a",
+      "bytes": 2391,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-149"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-car-deals-otd-and-inspections/references/dealer-trap-decoder-and-ppi.md",
+      "sha256": "88998711885604d695561df47cbc1c8a3af88806e764cd8901c617afb02983a5",
+      "bytes": 843,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-149-REF-1"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-fake-review-and-quality-forensics/SKILL.md",
+      "sha256": "07a9314a900e561ff7d532378356dc681c8c3df666f7f47674320403cf89cec4",
+      "bytes": 2012,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-150"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-fake-review-and-quality-forensics/references/review-forensics-and-repairability.md",
+      "sha256": "ce799740d6fea3af77e9ed3bd605ffbc0aff245da54c27e180d7581ec88ba2a0",
+      "bytes": 1083,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-150-REF-1"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-warranties-returns-and-resale/SKILL.md",
+      "sha256": "bb2883e1830acf321ef340d76b4dc0813eb1d08fa240a44c374ca5ee8ddbbd8c",
+      "bytes": 1999,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-151"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-warranties-returns-and-resale/references/warranty-and-price-protection-playbook.md",
+      "sha256": "cfe2ad171e51cbdda8833f262f045a9dbb90fa2cb0417a3377c3a2545464b308",
+      "bytes": 755,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-151-REF-1"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/ALL_BUYING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "07444d83083006949eb9c61536dffe21d8dad77715ff9206eaf0d97e5f0b25c9",
+      "bytes": 9989,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/README.md",
+      "sha256": "75b8dd99c55b32066b7d61f221beb4c59fce152bb944569a11b1ab1cc91cc014",
+      "bytes": 918,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/homelab-beginner-nas-docker-and-tailscale/SKILL.md",
+      "sha256": "b797d32ee3c04a3a4299a6346660a36fe8f3d7e66e39a270e56ee2252be1aa85",
+      "bytes": 2211,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-152"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/homelab-beginner-nas-docker-and-tailscale/references/zero-open-port-homelab-guide.md",
+      "sha256": "19cb0a30a0d53d7198093b8ef0eaf193e2ef62fc0decb27cbcf3152dcf8e8d64",
+      "bytes": 927,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-152-REF-1"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/smarthome-local-protocols-and-hardware/SKILL.md",
+      "sha256": "8426c951c6159ad43e5fda333a1dee899bab7dfe143e43baec19a3eabe8e5227",
+      "bytes": 2321,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-153"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/smarthome-local-protocols-and-hardware/references/2026-matter-thread-zigbee-matrix.md",
+      "sha256": "c2a7532509acf7e6aa54b9852edb94735b00158c98f8e433f56993098e0cdcbd",
+      "bytes": 1002,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-153-REF-1"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/smarthome-reliable-automations-and-ux/SKILL.md",
+      "sha256": "e83e8497c1871f06b6df7567cc45744a16e0d8700ddf46665e86bdfb7af834b0",
+      "bytes": 2127,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-154"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/smarthome-reliable-automations-and-ux/references/wall-switch-fallback-and-automation-patterns.md",
+      "sha256": "1cbd1d62af78a5eefc0b11730f3117e6675b9797c66a0c21ebf318f4f591226d",
+      "bytes": 773,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-154-REF-1"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/ALL_SMARTHOME_SKILLS_MASTER_PROMPT.md",
+      "sha256": "37c30542cf7d7dea946400fe7be4992f107bcfcc26df42bfea36b234f63c3254",
+      "bytes": 10280,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/README.md",
+      "sha256": "0733571f34c0ef8501a3eb888bab795fd189b3cebaaa6a7d0165df2c175901b4",
+      "bytes": 1030,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/communication-executive-and-persuasive/SKILL.md",
+      "sha256": "71cd0b4f01379eee59540ad7baadb403b806b5d1a84490bb7a2ceb5a4e6244f7",
+      "bytes": 1717,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-155"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/communication-executive-and-persuasive/references/communication-templates.md",
+      "sha256": "a613da31ba7af644abbdf593179b3f74b65cbac9e004d8f7fa58688e53d4aff3",
+      "bytes": 642,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-155-REF-1"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/execution-project-and-system-design/SKILL.md",
+      "sha256": "a712caab848fe57bbdc1671ddcdac4315d543a0139fd9d6e8b14278e40a290bf",
+      "bytes": 1577,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-156"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/execution-project-and-system-design/references/execution-roadmap-templates.md",
+      "sha256": "22cc28a94cffde030c909d6ce6f33c44eaea0bf10ea1be289550387151200f60",
+      "bytes": 681,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-156-REF-1"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/learning-mastery-accelerator/SKILL.md",
+      "sha256": "4e006a64da7a0d02420c7b050a3b2e1e4a7c202c323fecb22924c70ade7596a5",
+      "bytes": 1631,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-157"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/learning-mastery-accelerator/references/learning-drills-and-ladders.md",
+      "sha256": "e899824a15b95e3d337d15c5d7240d257350787097d8d087c4239a5f6a776766",
+      "bytes": 826,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-157-REF-1"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/thinking-first-principles-decisions/SKILL.md",
+      "sha256": "7260b6c03689022fbcaa9cd6ad9a19441fd9c9165cd7654a9d906a6691c681a0",
+      "bytes": 1761,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-158"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/thinking-first-principles-decisions/references/decision-frameworks-and-templates.md",
+      "sha256": "5e9a09315e95a56d6afcb0ed47caabba49ce9e417da758741e19ba8caf478bd5",
+      "bytes": 816,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-158-REF-1"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/ALL_STRATEGY_SKILLS_MASTER_PROMPT.md",
+      "sha256": "4ece6e3a0cbfe4927119785b06ab40c6194a9fb8e32c48a9bb79d1117183b94e",
+      "bytes": 10664,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/README.md",
+      "sha256": "14605755ce1d38ef3fc2c2d94387e1cfeeaf6e4c4e02cad4204b83fc89c00853",
+      "bytes": 852,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-encounter-balance-and-pacing/SKILL.md",
+      "sha256": "5de704ca027ed12db31793f7a07d7c86638974ec3d6e70a35d6875adc4e9f39b",
+      "bytes": 1977,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-159"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-encounter-balance-and-pacing/references/action-economy-and-tactics.md",
+      "sha256": "f9e21648789a02ac0e38c0a5cdfeca68941013be364e07bcca4a0afd0c987748",
+      "bytes": 955,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-159-REF-1"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-lazy-session-prep-and-sandboxes/SKILL.md",
+      "sha256": "ea74f878a8ba7aa3b0cc3d4a12a7263513bf20b786aec92d765048ee79348e30",
+      "bytes": 2040,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-160"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-lazy-session-prep-and-sandboxes/references/lazy-gm-prep-checklist.md",
+      "sha256": "d82ec545c4a020f2ca9bc9729a8bdc570eb3d0383f43d5a84d845c641f8b6563",
+      "bytes": 1077,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-160-REF-1"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-npcs-mysteries-and-table-craft/SKILL.md",
+      "sha256": "9a200ac57203954b7a8f6eebd68f0a67901b33b694e144dce7ed1208b5236210",
+      "bytes": 1933,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-161"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-npcs-mysteries-and-table-craft/references/three-clue-mystery-and-npc-cards.md",
+      "sha256": "64b8a7dc0817730d7d70c031cd9919c84dc22080de23a4f73bd162ac61ade867",
+      "bytes": 1029,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-161-REF-1"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ALL_TTRPG_SKILLS_MASTER_PROMPT.md",
+      "sha256": "d4738a67c8e636a0b1734d4e8808c1b6d82464d77a637d6666bd4a39d39868b9",
+      "bytes": 9879,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Travel Planning & Logistics/README.md",
+      "sha256": "c431e0755d5155603db76cdc902e69b72ace97281dd09f6fd7c672998d82c4e1",
+      "bytes": 951,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-budget-flights-and-lodging/SKILL.md",
+      "sha256": "52c0d2f2ba9e2f20f401b3d5ddc7725abed4bcca7fa2cb6ee93c4f824183497e",
+      "bytes": 1791,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-162"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-budget-flights-and-lodging/references/budget-and-booking-checklist.md",
+      "sha256": "bc4a14c6ee57e5e2add3cc83eb94e1a18f68bebee4c2d501ea72949aa723891b",
+      "bytes": 509,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-162-REF-1"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-itinerary-and-pacing/SKILL.md",
+      "sha256": "4ae891c7db2fc347bebae705f39882d4839684a7eb1bc0193be51f3348426eda",
+      "bytes": 1478,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-163"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-itinerary-and-pacing/references/itinerary-pacing-templates.md",
+      "sha256": "91bf827b3e161367708e0871fc041a2710abcb017b5e93ddb37b05fad43c5bb6",
+      "bytes": 496,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-163-REF-1"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-packing-and-prep-checklists/SKILL.md",
+      "sha256": "5a70b0b987c768cce4e061c63f1078cf116653a1e1930133c89785c1fb7eb2b5",
+      "bytes": 1584,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-164"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-packing-and-prep-checklists/references/packing-and-prep-master-list.md",
+      "sha256": "7fbf3f06b97d11165686db2c24ca59072df33a5d9f152f7d38a6f6bee76ddbb2",
+      "bytes": 527,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-164-REF-1"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-safety-and-local-etiquette/SKILL.md",
+      "sha256": "9e7d0e58c09ea3d7bbea71afc341293cebdba6cc4e5ffc0463746be5f4dca9b9",
+      "bytes": 1783,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-165"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/travel-safety-and-local-etiquette/references/safety-and-etiquette-card.md",
+      "sha256": "e7533c99daf3204b46210787ac99383c877e49b444737e275a2f27bcd32e4150",
+      "bytes": 533,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-165-REF-1"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/ALL_TRAVEL_SKILLS_MASTER_PROMPT.md",
+      "sha256": "585bf84e330230563d5656b0d3aee6b23bcaad620587b4193ee85098755e9ae0",
+      "bytes": 9690,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "UI-UX & Product Design/README.md",
+      "sha256": "dda938ef18b6ab7007b3a0e660010ca02fef43eaef5dcc71394c94f1987d00d9",
+      "bytes": 1160,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-accessibility-and-motion/SKILL.md",
+      "sha256": "4ffe98d7418eaa3c979fabeb2c24a118148f1c1284ea2082f1e0097f79434923",
+      "bytes": 2111,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-166"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-accessibility-and-motion/references/wcag-and-motion-curves.md",
+      "sha256": "f50139325c1d906be51a593f4ce483dd4a68b6f1750a48bb0b60599a41b52d61",
+      "bytes": 723,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-166-REF-1"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-game-hud-and-menus/SKILL.md",
+      "sha256": "3bbaf3cdb378d884d5d0338ab01b6881c1f10d4d56015269acdb2625f724af2b",
+      "bytes": 2277,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-167"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-game-hud-and-menus/references/game-hud-patterns.md",
+      "sha256": "891a29150764653c33573f97aca079f016b191f55610e6d12e76989739b050b8",
+      "bytes": 792,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-167-REF-1"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-visual-systems-and-craft/SKILL.md",
+      "sha256": "ed028428cc479cdc19c70d1a93194a9989ea722f1665d779406b8d1da661f6a8",
+      "bytes": 2511,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-168"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-visual-systems-and-craft/references/design-token-and-typography-guide.md",
+      "sha256": "247483f43393bd902feeb7d46ca4439cc3af05c21ead3dc15fac9f05808ce8e5",
+      "bytes": 890,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-168-REF-1"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ux-architecture-and-flows/SKILL.md",
+      "sha256": "3815ca85e599a912870885f9d2adf507fc83fbe8875e64faac424f6e689a31e5",
+      "bytes": 2035,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-169"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ux-architecture-and-flows/references/ux-flow-and-state-matrix.md",
+      "sha256": "48549c380b09fa1f843db2b69ed13c38e4fe7eedb750c4a97fad16a1800a49e3",
+      "bytes": 988,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-169-REF-1"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ux-design-critique-and-conversion/SKILL.md",
+      "sha256": "f7baa40a727ee8d0fb7c7db90a75f638f92b6dd706e45f6eccb10b3b4575258e",
+      "bytes": 1845,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-170"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ux-design-critique-and-conversion/references/ux-critique-scorecard.md",
+      "sha256": "a71302b88f35114c0f9b391a852836f2667c8fe204afc60da9f78c28cc3a39c4",
+      "bytes": 604,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-170-REF-1"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ALL_UIUX_SKILLS_MASTER_PROMPT.md",
+      "sha256": "71be22e058ad7b010915bb75e9315114d4699a83838072acd751d8878ed0c70f",
+      "bytes": 15841,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Visual Media & Prompting/README.md",
+      "sha256": "9e96051b92d46c8c3c1427d5fc174cce11429632be1b42462fc2effe458ffea4",
+      "bytes": 1048,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-audio-music-and-sfx-direction/SKILL.md",
+      "sha256": "612aaabe02177ddadd47742c15f1cb5083b98bb7b9d3c24b140ef39a4d14b9a1",
+      "bytes": 2196,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-171"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-audio-music-and-sfx-direction/references/audio-mood-and-sfx-palette.md",
+      "sha256": "843ffe0ce899257fd2360b00c97c2bcab4e9512f70fd325f73713c3309027775",
+      "bytes": 1044,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-171-REF-1"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-character-and-style-consistency/SKILL.md",
+      "sha256": "df2e5008bffe1ca3891e9bc309104cf6e4b5a5763bf87b8803b54121199b4bd7",
+      "bytes": 2375,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-172"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-character-and-style-consistency/references/consistency-workflows-and-anchors.md",
+      "sha256": "5e3c15057cec82d875748771dc47c175ac08c2a3e3bf92e404ca7ee76625d725",
+      "bytes": 975,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-172-REF-1"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-image-prompt-engineering/SKILL.md",
+      "sha256": "d741a33f1c918e3861690c3b4af1fb3738469a546a262bc9f50b5ded4ed844d2",
+      "bytes": 2749,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-173"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-image-prompt-engineering/references/optical-and-style-prompt-bank.md",
+      "sha256": "71507a8d29f39b25891ab8b9e6df64546458d8efb1c1e5a760551ed886b8792b",
+      "bytes": 1408,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-173-REF-1"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-video-cinematography-storyboards/SKILL.md",
+      "sha256": "9c1ca9baaa4a6d82a8586e0a322e35228285ce772a84d2f420f2c370ef37e74c",
+      "bytes": 2403,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-174"
+    },
+    {
+      "source_path": "Visual Media & Prompting/media-video-cinematography-storyboards/references/storyboard-and-video-prompt-guide.md",
+      "sha256": "dc733164a54d11da4b9d052dc5b49de26a79cfbf1684e068184ad1884fc48d5b",
+      "bytes": 1111,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-174-REF-1"
+    },
+    {
+      "source_path": "Visual Media & Prompting/ALL_MEDIA_SKILLS_MASTER_PROMPT.md",
+      "sha256": "c6bd06237d30290d48cb9d3efb59de21be2b5bc94c82e73521d8366a853f9901",
+      "bytes": 15287,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/README.md",
+      "sha256": "e54d17334b37ce7e4724ec69339b1d5cf60b5bca3e65b4b4ad7bfc5f9d904efc",
+      "bytes": 898,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-fiber-arts-math-and-pattern-audit/SKILL.md",
+      "sha256": "953ffc9dd847510d755bd38ca855e4e23a0b85ac22b416fedbc68e46a3067dcc",
+      "bytes": 2314,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-175"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-fiber-arts-math-and-pattern-audit/references/gauge-conversion-and-pattern-verification.md",
+      "sha256": "7b7c65409b1005d04ef4f6dc99dd324d3b648faec6448d3e19e508391b5fa6cf",
+      "bytes": 925,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-175-REF-1"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-sewing-patterns-and-machine-triage/SKILL.md",
+      "sha256": "d8e4e41a9568b2a18196abb55a15f39dee60dfee3f43b6e686672c588fa0bd3a",
+      "bytes": 1854,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-176"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-sewing-patterns-and-machine-triage/references/sewing-needles-tension-and-fit.md",
+      "sha256": "f6b5902605601224e08b0c235c9367895103553e10a30a354f3f7f25834bf76f",
+      "bytes": 908,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-176-REF-1"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-woodworking-joinery-and-finishing/SKILL.md",
+      "sha256": "4781b22957b455f76bf3e246010c1fb86f930c8df05a635dc56dd35057f23604",
+      "bytes": 2365,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-177"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-woodworking-joinery-and-finishing/references/wood-movement-joinery-and-shop-safety.md",
+      "sha256": "2a1ca09e7a0ffcc898791787a36e683eb2d2dd74a6e360b00060a72e4e467141",
+      "bytes": 1051,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-177-REF-1"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/ALL_CRAFTS_SKILLS_MASTER_PROMPT.md",
+      "sha256": "e00cc48126eed84940b5b01b43acc4b3dafdbadff2ad3e44950b1b06119a1545",
+      "bytes": 10339,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/README.md",
+      "sha256": "53a6ba1773535b96184f19150dce495bb7630f87983484ee8bc10a2491cc1061",
+      "bytes": 1221,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "suite_readme"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/world-architecture-systems/SKILL.md",
+      "sha256": "a7d1b2f31736d0e0e1b6c26cc8bc2bda6ad09d0c035ee70a050baf30c4c85601",
+      "bytes": 2838,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-178"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/world-architecture-systems/references/worldbuilding-frameworks.md",
+      "sha256": "2e6e0fc8e4e6e701de88f4a9f93637ffba100b34405abd141c2f9f4b08804534",
+      "bytes": 1218,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-178-REF-1"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/world-factions-and-politics/SKILL.md",
+      "sha256": "ec6064bffeee914ef764dec32d7caf259346c3373b3931f8efa650be61e10ac9",
+      "bytes": 1726,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-179"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/world-factions-and-politics/references/faction-web-templates.md",
+      "sha256": "ee605fac03bb03dc7ea3b854825ec8bf30782ab74b74cbc9e43d0fbb913ff2ee",
+      "bytes": 774,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-179-REF-1"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-character-psychology/SKILL.md",
+      "sha256": "7436f9320e1091265dcffee7e35300d9777c9809bfdf94058bb90177750f1dc9",
+      "bytes": 2244,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-180"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-character-psychology/references/character-blueprint-sheets.md",
+      "sha256": "4afbe51061b12624c156a8740279dc2bf78dda36784013941a21263fae5a3f5f",
+      "bytes": 1165,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-180-REF-1"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-editing-and-critique/SKILL.md",
+      "sha256": "2eac8c364e67d4f4d33d526737461e69701e8ce65be648c9859f9f7320383209",
+      "bytes": 2020,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-181"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-editing-and-critique/references/editing-passes-and-line-polish.md",
+      "sha256": "e0c3653852352b77d660e40e439a7247026f3373ade3ac071539b68fd65b8899",
+      "bytes": 1177,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-181-REF-1"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-plot-and-scene-craft/SKILL.md",
+      "sha256": "7a88213d9cfd8681cf64cbca66e2caf1088eb6acf987d6c1a68c0e68cb2804ce",
+      "bytes": 2206,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "skill",
+      "jump_id": "SKILL-182"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/writing-plot-and-scene-craft/references/plot-structures-and-pacing-curves.md",
+      "sha256": "437c4540a0ac4156945a25c2e51dc05eee9cae5906120b802a795409255f9d9e",
+      "bytes": 1409,
+      "embedded_in": "01_ULTIMATE_AI_SKILLS_SUPERDOC.md",
+      "role": "reference",
+      "jump_id": "SKILL-182-REF-1"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/ALL_WORLDBUILDING_SKILLS_MASTER_PROMPT.md",
+      "sha256": "6eeaebcd958e94fe217348ca0185ff144d115a13165ac2a1db4b439505ce5a42",
+      "bytes": 17877,
+      "embedded_in": "original_skills/ (deduplicated: 100% of skills+refs already verbatim in 01_ULTIMATE_AI_SKILLS_SUPERDOC.md)",
+      "role": "suite_master_mirror",
+      "modular_coverage_verified": true
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/maker-fdm-and-resin-design-rules/scripts/print_tolerance_and_cost_calc.py",
+      "sha256": "d1139ef7fb42da48b975e191ae6fc17f25fce5cf5ac0a07cd1daaf9e6baca29f",
+      "bytes": 3392,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-01"
+    },
+    {
+      "source_path": "3D Skills/3d-modeling-curves/scripts/curve_mesh_toolkit.py",
+      "sha256": "8770309cde6233a0e41cc24fcd0601738fb71e3ff959d295c8919272c0860400",
+      "bytes": 21719,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-02"
+    },
+    {
+      "source_path": "3D Skills/3d-spatial-qa-and-collision-audit/scripts/mesh_spatial_qa_audit.py",
+      "sha256": "d9535bd32068b8f598423bed689ee54fc55a41ffe2b33907b097b4a54c94c05f",
+      "bytes": 16201,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-03"
+    },
+    {
+      "source_path": "3D Skills/3d-texture-pbr-design/scripts/generate_pbr_textures.py",
+      "sha256": "dbcc2cb869622a2e15b0472d33ea9e3076532015b64a3fd6dbb080f1959115df",
+      "bytes": 18046,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-04"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/meta-skill-architect/scripts/validate_skill_pack.py",
+      "sha256": "0c01bf66fdfed4594dbddab0b3ea73d46d3a458b4fa3086657aacc1668658e8c",
+      "bytes": 7034,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-05"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/baking-bakers-math-and-pastry-science/scripts/bakers_and_brew_calc.py",
+      "sha256": "9491dcefa356591b87fc03e55df2d4b7479a9f4a648d791fcdedb23db3822562",
+      "bytes": 4634,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-06"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/biz-unit-economics-and-metrics/scripts/unit_economics_calc.py",
+      "sha256": "12f25fc395adc3d84f74ed9a399efe9c83d3c0083503440966f4daeb405820ad",
+      "bytes": 2811,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-07"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/strategy-ev-odds-and-tilt-control/scripts/strategy_ev_and_odds_calc.py",
+      "sha256": "aa83b175c56eac8579e995af9b4435abc47a3bdebf7a31b3bad3dd8972884517",
+      "bytes": 3707,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-08"
+    },
+    {
+      "source_path": "Coding/coding-universal-ai-workflow/scripts/repo_health_audit.py",
+      "sha256": "c90f8eced7c86252c1002547d6203622e753fbfd587a01ba441db5d4688f3fcf",
+      "bytes": 7310,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-09"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/cooking-budget-meal-prep/scripts/recipe_scaler_and_macros.py",
+      "sha256": "85752e2dacae9acea33fc1b57534445338c770d99f2005a3f26bac0591afc6f3",
+      "bytes": 2932,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-10"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/sec-cloud-containers-cicd/scripts/security_config_audit.py",
+      "sha256": "99b99baa02592d4cfbb68f8e8ae20164577dd5cb60faaa852da37e303ab65e9d",
+      "bytes": 4762,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-11"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/data-sql-and-exploratory-analysis/scripts/csv_quick_profiler.py",
+      "sha256": "061d8aa6fe00d6a9afad35231168a2562d42fe57b0971b18d831b6c62949339c",
+      "bytes": 5128,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-12"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/crisis-72hr-kit-and-home-readiness/scripts/emergency_kit_calculator.py",
+      "sha256": "76f85001f4974528ddbfb87f8cbfe12edaa0b48b7723bce306a06169b38347a9",
+      "bytes": 2528,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-13"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/event-food-drinks-and-guest-experience/scripts/event_planner_calc.py",
+      "sha256": "4a793d1f8b1aef934e9df4d89d861ac3a268fd1cf29ee469d012eb69b5d3f1cd",
+      "bytes": 3274,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-14"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/fitness-strength-and-hypertrophy/scripts/workout_progression_calc.py",
+      "sha256": "0b108c98b24ed0ee7ab2e9db25e03523670fb74addd67802fe47f7852df7565c",
+      "bytes": 2956,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-15"
+    },
+    {
+      "source_path": "Game Design & Systems/gamedesign-progression-and-economy/scripts/game_balance_sim.py",
+      "sha256": "628d75086ece669938c8652c4708d6978e5213ae8099dcad335a797dc7ddb596",
+      "bytes": 4544,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-16"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/outdoor-trip-planning-pacing-and-nav/scripts/trail_pacing_and_pack_calc.py",
+      "sha256": "b4a8750485955f664664d0789ceb729c37af1c0e181a57c80d56153ee83e6849",
+      "bytes": 4342,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-17"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/interior-layout-clearances-and-zoning/scripts/room_layout_and_lighting_calc.py",
+      "sha256": "57a886dc230d27fe8bd280369f4108e11230c443562dd3688e88d08a3926fb41",
+      "bytes": 4011,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-18"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/invest-index-portfolios-and-fee-drag/scripts/investing_and_retirement_calc.py",
+      "sha256": "6ff41f1a0f485fc95e4de0da79143e2b71fa631b2dd3187ef2cde08ec586dce6",
+      "bytes": 4035,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-19"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/music-theory-chords-and-moods/scripts/music_theory_helper.py",
+      "sha256": "816ba54dab1a67d1805fbbc107e636657f3d8babf4ede7f9a8c2c3471e3378ad",
+      "bytes": 3269,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-20"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/finance-debt-and-credit-strategy/scripts/finance_planner_calc.py",
+      "sha256": "3d2529fd61d5d05b3e946ad3c7c821d5c540f65371fa14b91e1a3269b8ef8ed0",
+      "bytes": 4469,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-21"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/pm-prioritization-and-roadmaps/scripts/roadmap_prioritizer_calc.py",
+      "sha256": "9dcb9db06bc641a5ef9600193306037aa7451fa8eeb23dc92e2595df79c55cf8",
+      "bytes": 3398,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-22"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/research-reddit-forensics/scripts/research_triage_helper.py",
+      "sha256": "b411178c13d2ef1739918ea45bace15e33e202a4124d04989f89dc7a94510945",
+      "bytes": 7811,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-23"
+    },
+    {
+      "source_path": "Roleplay/roleplay-memory-engine/scripts/memory_compactor.py",
+      "sha256": "8c9ae93f29b6f1c9eb0282f283fe44faebf0dca8b75b729ba0ab881147784ec0",
+      "bytes": 9520,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-24"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/buying-car-deals-otd-and-inspections/scripts/big_ticket_deal_analyzer.py",
+      "sha256": "a891d13629ecf5596d3b645db9bfbdb4bd7261a070d52dfd61b2f8486a6111d6",
+      "bytes": 3933,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-25"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/ttrpg-encounter-balance-and-pacing/scripts/ttrpg_dice_and_encounter_calc.py",
+      "sha256": "28efc066777fd538eeca9d5830d056574365aeba1beb606e0dc09776c0a5c7dd",
+      "bytes": 3614,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-26"
+    },
+    {
+      "source_path": "UI-UX & Product Design/ui-visual-systems-and-craft/scripts/design_token_auditor.py",
+      "sha256": "ebe5115a3558806d2a14c0b1a04fdc7a4322365f537afc9ffbb3fdc9d801c743",
+      "bytes": 4067,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-27"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/craft-woodworking-joinery-and-finishing/scripts/craft_materials_and_gauge_calc.py",
+      "sha256": "7a9d410f95d21d17510a4a56b92fbbc1c875196c64f20b4aa06be2fa3e53fa63",
+      "bytes": 3623,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-28"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/world-architecture-systems/scripts/world_bible_validator.py",
+      "sha256": "f283bed23e108029797f51729a14756673207a2ffcdb6f133e32d56a4a6c6c03",
+      "bytes": 8148,
+      "embedded_in": "02_ALL_29_PYTHON_TOOLS_SUPERDOC.md",
+      "role": "python_tool",
+      "jump_id": "TOOL-29"
+    },
+    {
+      "source_path": "3D Printing, CAD & Hardware Maker Craft/QUICK_START_UNIVERSAL_MAKER_PROMPT.md",
+      "sha256": "fafb5f2c4c035fb269e883f80fdc716c6d3e1cf1a85b7520c7fdeaf2e77bb3dc",
+      "bytes": 1515,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-01"
+    },
+    {
+      "source_path": "3D Skills/QUICK_START_UNIVERSAL_3D_PROMPT.md",
+      "sha256": "1e3fce2e39a387e91dc0e0f27b8112f4ff6334c55c0b1098d584223da8f9ca79",
+      "bytes": 2101,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-02"
+    },
+    {
+      "source_path": "Academic Papers, Studying & Exam Mastery/QUICK_START_UNIVERSAL_ACADEMIC_PROMPT.md",
+      "sha256": "3835e900713d8e853d479842ab2cc20ed338560b98b6c2f515708bc91528f030",
+      "bytes": 1468,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-03"
+    },
+    {
+      "source_path": "AI Prompting & Meta-Skills/QUICK_START_UNIVERSAL_PROMPTING_PROMPT.md",
+      "sha256": "8c5c9af17c7d743e102e77f273d76015febedcd24381312a9af2ed40cf97ceb5",
+      "bytes": 1835,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-04"
+    },
+    {
+      "source_path": "Baking Science, Fermentation & Specialty Coffee-Tea/QUICK_START_UNIVERSAL_BAKING_PROMPT.md",
+      "sha256": "9ac5b05e6d100fe212c39fdb81b1b14343187bd3071d80ae93d291cc3f18fde1",
+      "bytes": 1504,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-05"
+    },
+    {
+      "source_path": "Business, Marketing & Content Growth/QUICK_START_UNIVERSAL_BUSINESS_PROMPT.md",
+      "sha256": "1309d70715823e5d5a567eafb441814219b42dae633167de05ed534dc9061e35",
+      "bytes": 1522,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-06"
+    },
+    {
+      "source_path": "Career, Resumes & Interviews/QUICK_START_UNIVERSAL_CAREER_PROMPT.md",
+      "sha256": "6acac755d428513da45998d9ab59d775f613e07ef47efcf1f393d21571ec5ac3",
+      "bytes": 1521,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-07"
+    },
+    {
+      "source_path": "Caregiving, Elder Care & Family Life Admin/QUICK_START_UNIVERSAL_CAREGIVING_PROMPT.md",
+      "sha256": "e4691a03ccf96fabcd3b834f0914445ef322a1457a3f5ef00c8a5f5a87e75388",
+      "bytes": 1570,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-08"
+    },
+    {
+      "source_path": "Chess, Strategy Games & Tactical Analysis/QUICK_START_UNIVERSAL_STRATEGYGAMES_PROMPT.md",
+      "sha256": "e61fd4df297d36d85e4f566535e52b9bf2c99109d3342765d6367901afc54cd3",
+      "bytes": 1404,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-09"
+    },
+    {
+      "source_path": "Coding/QUICK_START_UNIVERSAL_CODING_PROMPT.md",
+      "sha256": "0d6e93d6de4f7ecc5e44df97937ae4e72763feb2a3c65e0aa6039b4a818de812",
+      "bytes": 3017,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-10"
+    },
+    {
+      "source_path": "Comics, Manga, Storyboarding & Visual Narrative/QUICK_START_UNIVERSAL_COMICS_PROMPT.md",
+      "sha256": "24e6216aaa057828712319fb8e7db334f0e23542f2589e0944f63b93bcf8d9aa",
+      "bytes": 1273,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-11"
+    },
+    {
+      "source_path": "Communication, Negotiation & Difficult Conversations/QUICK_START_UNIVERSAL_COMMS_PROMPT.md",
+      "sha256": "edc1a5f1cefe60d1e77e36023276367f0eb174c1a67b1163c8bc25ed1432183d",
+      "bytes": 1494,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-12"
+    },
+    {
+      "source_path": "Contracts, Policies & Legal Literacy/QUICK_START_UNIVERSAL_LEGAL_PROMPT.md",
+      "sha256": "965cbbf440ba5c42a65f521b9dd4b8b9fcd86a0e648b4cd8ca52918b5b6d62f5",
+      "bytes": 1574,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-13"
+    },
+    {
+      "source_path": "Cooking, Meal Prep & Nutrition/QUICK_START_UNIVERSAL_COOKING_PROMPT.md",
+      "sha256": "21a91ab3da5919765cba9b7ca2a53b525f0366f80867bc76bf67c4e1e43fa861",
+      "bytes": 1614,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-14"
+    },
+    {
+      "source_path": "Cybersecurity & DevSecOps/QUICK_START_UNIVERSAL_SECURITY_PROMPT.md",
+      "sha256": "553628080c8c4a7ec5ebfd9a666019e891782c9b0ca2f39f6fa3b591c3f9c8e2",
+      "bytes": 1893,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-15"
+    },
+    {
+      "source_path": "Data Analysis, Excel & Spreadsheets/QUICK_START_UNIVERSAL_DATA_PROMPT.md",
+      "sha256": "89118f7591b434f9102c6449ed0bccabaac6978ef35eed401e72f2bcc241af55",
+      "bytes": 1525,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-16"
+    },
+    {
+      "source_path": "Emergency Preparedness & Crisis Readiness/QUICK_START_UNIVERSAL_EMERGENCY_PROMPT.md",
+      "sha256": "f91b548cb997c66cd59d3f2fe4ddeec6a39d013698dd6429b7954413089f7788",
+      "bytes": 1489,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-17"
+    },
+    {
+      "source_path": "Event Planning, Hosting & Group Logistics/QUICK_START_UNIVERSAL_EVENT_PROMPT.md",
+      "sha256": "4c3073267b794655cda2de911c645105c65e3ca42af25cb3f330da7e2edacc18",
+      "bytes": 1408,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-18"
+    },
+    {
+      "source_path": "Executive Function, ADHD & Focus Systems/QUICK_START_UNIVERSAL_FOCUS_PROMPT.md",
+      "sha256": "86a940e4e41ed73035a7a490f506a3dec8db5a326f056daaa35fd3261e479391",
+      "bytes": 1432,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-19"
+    },
+    {
+      "source_path": "Fitness, Mobility & Recovery/QUICK_START_UNIVERSAL_FITNESS_PROMPT.md",
+      "sha256": "e23236eb56cfc6ad1aed51f2783ff352223b4d3dfeab2dcab9823e425eff95ea",
+      "bytes": 1602,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-20"
+    },
+    {
+      "source_path": "Game Design & Systems/QUICK_START_UNIVERSAL_GAMEDESIGN_PROMPT.md",
+      "sha256": "ed5b7c056676eb76d32af1f3a0ff7c69935501ec329eb86b12cb5bd039f0957c",
+      "bytes": 1714,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-21"
+    },
+    {
+      "source_path": "Gardening, Houseplants & Urban Growing/QUICK_START_UNIVERSAL_GARDENING_PROMPT.md",
+      "sha256": "a5d3794609871a039a3b73f168ae8b3627bbb2182fbcb6d9aa7b4efa44edead6",
+      "bytes": 1358,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-22"
+    },
+    {
+      "source_path": "Genealogy, Oral History & Digital Preservation/QUICK_START_UNIVERSAL_GENEALOGY_PROMPT.md",
+      "sha256": "84375ec370a0feac95303d9e900f146f30c2232a4586a219dfa65426074c17ba",
+      "bytes": 1559,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-23"
+    },
+    {
+      "source_path": "Hiking, Camping & Outdoor Adventure Craft/QUICK_START_UNIVERSAL_OUTDOOR_PROMPT.md",
+      "sha256": "cf789bb1546ab98c3d1513df42e54260abdff05d1e5cef533c1ce759caf0b339",
+      "bytes": 1483,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-24"
+    },
+    {
+      "source_path": "Home, DIY, Auto & Tech Troubleshooting/QUICK_START_UNIVERSAL_DIY_PROMPT.md",
+      "sha256": "28bc07d7584944a89bdec50f3e2a7cb9fe45f26a9f50510e123f7968e50ba87b",
+      "bytes": 1486,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-25"
+    },
+    {
+      "source_path": "Interior Design, Room Layout & Decluttering/QUICK_START_UNIVERSAL_INTERIOR_PROMPT.md",
+      "sha256": "307ed051f67978a5847bba864a1a9754a576c45da211c5da8a164c73447e0da2",
+      "bytes": 1395,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-26"
+    },
+    {
+      "source_path": "Investing, Retirement & Tax-Smart Wealth/QUICK_START_UNIVERSAL_INVESTING_PROMPT.md",
+      "sha256": "51a31be8627d3734f01dd6a1b2445a317ca1a916b47f7b4058802053510ea73e",
+      "bytes": 1369,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-27"
+    },
+    {
+      "source_path": "Language Learning & Translation/QUICK_START_UNIVERSAL_LANGUAGE_PROMPT.md",
+      "sha256": "9b3141effdf3edeae3997612a00614b605ab46ead8259177b036f24020dba77b",
+      "bytes": 1457,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-28"
+    },
+    {
+      "source_path": "Medical & Healthcare Navigation/QUICK_START_UNIVERSAL_HEALTHCARE_PROMPT.md",
+      "sha256": "e60c3ab498ea513f68debee73b9bd5b4bfe031ca0c10c63e5602deaa214fe734",
+      "bytes": 1668,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-29"
+    },
+    {
+      "source_path": "Music Theory, Songwriting & Audio Production/QUICK_START_UNIVERSAL_MUSIC_PROMPT.md",
+      "sha256": "411425b6468d6bddcf41c3ca498c3110fdb49266abb0cc1e7459abf08f5f14ac",
+      "bytes": 1455,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-30"
+    },
+    {
+      "source_path": "Parenting, Child Development & Family Routines/QUICK_START_UNIVERSAL_PARENTING_PROMPT.md",
+      "sha256": "d1c05209262633e702f86fc608466408952d28646021ccc3d045d4870a5939b3",
+      "bytes": 1480,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-31"
+    },
+    {
+      "source_path": "Personal Finance & Budgeting/QUICK_START_UNIVERSAL_FINANCE_PROMPT.md",
+      "sha256": "7ce3e164a4845064a9e8ed692d330ae79c5a2fe19263cf1ff38d8dca8a5c138d",
+      "bytes": 1619,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-32"
+    },
+    {
+      "source_path": "Personal Knowledge, Notes & Second Brain OS/QUICK_START_UNIVERSAL_PKM_PROMPT.md",
+      "sha256": "6435c280a0e2ca18734c27f77f768666340b9747089d6c0279dbb1f561ce4143",
+      "bytes": 1302,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-33"
+    },
+    {
+      "source_path": "Personal Privacy, Digital Hygiene & Account Security/QUICK_START_UNIVERSAL_PRIVACY_PROMPT.md",
+      "sha256": "1636d2285474b5bdfd050f933f04420df315f0d853a884824ed2fbd8c73ddc5d",
+      "bytes": 1445,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-34"
+    },
+    {
+      "source_path": "Personal Style, Capsule Wardrobe & Garment Care/QUICK_START_UNIVERSAL_STYLE_PROMPT.md",
+      "sha256": "1b656e7c7264c38c08e2179e0dbcd70abdec7f9440f4c24669c328d54dea16da",
+      "bytes": 1368,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-35"
+    },
+    {
+      "source_path": "Pet Care, Training & Behavior Basics/QUICK_START_UNIVERSAL_PETS_PROMPT.md",
+      "sha256": "8427902e41495a2d49be01a1928f50da1680d2355116d5fea6e360c20a3eda7d",
+      "bytes": 1662,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-36"
+    },
+    {
+      "source_path": "Photography, Videography & Editing Craft/QUICK_START_UNIVERSAL_PHOTOVIDEO_PROMPT.md",
+      "sha256": "5a80da4ad2f0a50047ebad395e9aa58db9ceb1e6c9381f7dfb18fc65765593bd",
+      "bytes": 1481,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-37"
+    },
+    {
+      "source_path": "Product Management, Roadmaps & Project Delivery/QUICK_START_UNIVERSAL_PM_PROMPT.md",
+      "sha256": "fbe45f52554f0a2cecf03c70773ba8d629429e20d753f184b50587abb2d1bb6f",
+      "bytes": 1364,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-38"
+    },
+    {
+      "source_path": "Public Speaking, Slide Design & Storytelling/QUICK_START_UNIVERSAL_SPEAKING_PROMPT.md",
+      "sha256": "f804db808ffba0bee846ff7c3a30e2adc24187a7bbbda2c07b1b7e00483c9922",
+      "bytes": 1369,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-39"
+    },
+    {
+      "source_path": "Real Estate, Renting & Moving Logistics/QUICK_START_UNIVERSAL_HOUSING_PROMPT.md",
+      "sha256": "a27684c02f1b6d5c8c793b92706f197eedce18d658bcabf24243fb4693684642",
+      "bytes": 1484,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-40"
+    },
+    {
+      "source_path": "RESEARCH AI SKILLS/QUICK_START_UNIVERSAL_RESEARCH_PROMPT.md",
+      "sha256": "c644e826f3d2cbc702fea0c18a3f9e66f5c52b3d287ef0b9cdce4b6324bb8fe0",
+      "bytes": 3663,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-41"
+    },
+    {
+      "source_path": "Roleplay/QUICK_START_UNIVERSAL_RP_PROMPT.md",
+      "sha256": "9f5087382a89b594971a4d573dbd359ed6fd53d2a66f8e6c0a8d1d19a1b19220",
+      "bytes": 3635,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-42"
+    },
+    {
+      "source_path": "Smart Buying, Car Deals & Consumer Negotiation/QUICK_START_UNIVERSAL_BUYING_PROMPT.md",
+      "sha256": "5534381e7474c19b08e6d01a71a267ee6eba4a2d5c8fa2c0db3f006bd233d3d2",
+      "bytes": 1382,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-43"
+    },
+    {
+      "source_path": "Smart Homes, Home Lab & Local-First Automation/QUICK_START_UNIVERSAL_SMARTHOME_PROMPT.md",
+      "sha256": "1d05dd1b891c33da6d86347221fd000773358f369a35968c70e74b769979880b",
+      "bytes": 1472,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-44"
+    },
+    {
+      "source_path": "Strategy, Decisions & Learning/QUICK_START_UNIVERSAL_STRATEGY_PROMPT.md",
+      "sha256": "df3e3bc44b1b00f9f927fc6b7e681f2dbb7d03c2def38b7f60a5d3cd33567011",
+      "bytes": 1491,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-45"
+    },
+    {
+      "source_path": "Tabletop RPGs, GMing & Campaign Craft/QUICK_START_UNIVERSAL_TTRPG_PROMPT.md",
+      "sha256": "9a6b82cc99e37b7ff40a4a5c8d71c86622127d72a4fe3d5553daa7f010d5a9d2",
+      "bytes": 1379,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-46"
+    },
+    {
+      "source_path": "Travel Planning & Logistics/QUICK_START_UNIVERSAL_TRAVEL_PROMPT.md",
+      "sha256": "cc85f0764b33ee0e46d3cce25409498b818feaf230617a4d89170435195a12ee",
+      "bytes": 1541,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-47"
+    },
+    {
+      "source_path": "UI-UX & Product Design/QUICK_START_UNIVERSAL_UIUX_PROMPT.md",
+      "sha256": "8bbd65a63ebe6f069a86d17587ea6154c38168427cb9707bc407f6957eb1085f",
+      "bytes": 1974,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-48"
+    },
+    {
+      "source_path": "Visual Media & Prompting/QUICK_START_UNIVERSAL_MEDIA_PROMPT.md",
+      "sha256": "c6cf5ad68c4f102897ec588487421b2a3887a802bac73d4ee4cbcb9866a5c19c",
+      "bytes": 1872,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-49"
+    },
+    {
+      "source_path": "Woodworking, Sewing & Maker Craftsmanship/QUICK_START_UNIVERSAL_CRAFTS_PROMPT.md",
+      "sha256": "e154825acc7170845165bfe8d9717a8a8a5340e8f074261d3feb9173357e6313",
+      "bytes": 1464,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-50"
+    },
+    {
+      "source_path": "Worldbuilding & Creative Writing/QUICK_START_UNIVERSAL_WORLDBUILDING_PROMPT.md",
+      "sha256": "5901f4580c6f3e79fc6595874108b3edbeac22f240aafc7ea9081cebbde2496e",
+      "bytes": 1885,
+      "embedded_in": "03_QUICK_START_ALL_51_SUITES_COMPACT.md",
+      "role": "quick_start",
+      "jump_id": "QUICK-51"
+    }
+  ]
+}

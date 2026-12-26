@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "working_notes": {
+      "command": "uvx",
+      "args": [
+        "mcp-sequential-thinking"
+      ]
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "deepwiki": {
+      "url": "https://mcp.deepwiki.com/mcp"
+    },
+    "fetch_md": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ]
+    },
+    "you_free_search": {
+      "url": "https://api.you.com/mcp/free"
+    }
+  }
+}
