@@ -9,6 +9,7 @@ Every MCP configuration in this folder is **100% free, requires zero paid subscr
 | [`fast-daily-driver-mcp.json`](fast-daily-driver-mcp.json) | **5** (`working_notes`, `context7`, `deepwiki`, `fetch_md`, `you_free_search`) | ⚡ **Fastest daily driver!** Ultra-low token overhead, instant live docs & web reading. |
 | [`global-zero-auth-mcp.json`](global-zero-auth-mcp.json) | **10** (Adds `gh_grep`, `ms_learn`, `ddg_search`, `arxiv`, `wikipedia`) | 🌐 **Global Research & Docs Brain** for Antigravity, Gemini CLI, Claude Desktop & Cursor. |
 | [`project-coding-and-browser-mcp.json`](project-coding-and-browser-mcp.json) | **5** (`serena` LSP, `git_local`, `chrome_devtools`, `playwright_ext`, `memory`) | 🛠️ **Deep Coding & UI Debugging** — turn on per-project when building or fixing apps. |
+| [`3d-blender-huggingface-mcp.json`](3d-blender-huggingface-mcp.json) | **5** (`blender` MCP + Poly Haven CC0, `huggingface` MCP, `context7`, `memory`, `fetch_md`) | 🎮 **Live Blender 3D Scene Control, Free CC0 PBR Textures & Hugging Face Hub!** |
 | [`vscode-copilot-mcp.json`](vscode-copilot-mcp.json) | **3** (`playwright-ext`, `ddg-search`, `fetch-md`) | 💻 Drop directly into `.vscode/mcp.json` for VS Code & GitHub Copilot. |
 | [`full-15-server-arsenal-mcp.json`](full-15-server-arsenal-mcp.json) | **18** (Complete Zero-Auth Arsenal) | 🚀 Master catalog to pick & toggle servers inside custom AI apps (do not enable all 18 at once on small models!). |
 

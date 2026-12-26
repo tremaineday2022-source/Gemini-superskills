@@ -1,10 +1,13 @@
 {
   "package_name": "gemini-community-superskills-pack",
-  "schema_standard": "Agent Skills Open Standard (agentskills.io SKILL.md + references/)",
-  "total_core_skills": 19,
+  "version": "2.0.0",
+  "schema_standard": "Agent Skills Open Standard (agentskills.io SKILL.md + references/ + scripts/)",
+  "total_core_skills": 30,
+  "total_categories": 8,
+  "total_mcp_presets": 6,
   "total_bonus_gem_suites": 51,
   "total_bonus_modular_skills": 182,
-  "total_verified_core_files": 37,
+  "total_verified_core_files": 66,
   "skills_summary": [
     {
       "name": "advanced-research-and-reporting",
@@ -16,7 +19,23 @@
     },
     {
       "name": "agentic-tool-router",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "blender-unity-3d-pipeline",
+      "category": "06-3d-blender-unity-and-gamedev",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "complete-devsecops-ai-security-encyclopedia",
+      "category": "08-mobile-autopilot-and-devsecops-study",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -24,7 +43,7 @@
     },
     {
       "name": "deep-intent-brainstormer",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -32,7 +51,7 @@
     },
     {
       "name": "dual-ai-collab-protocol",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -40,7 +59,7 @@
     },
     {
       "name": "efficiency-option-controller",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -48,7 +67,15 @@
     },
     {
       "name": "fast-research-pro",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "game-textures-pbr-master",
+      "category": "06-3d-blender-unity-and-gamedev",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -56,7 +83,7 @@
     },
     {
       "name": "gemini-web-auth-autopilot",
-      "category": "05-mobile-and-web-autopilot",
+      "category": "08-mobile-autopilot-and-devsecops-study",
       "file_count": 4,
       "files": [
         "SKILL.md",
@@ -66,8 +93,16 @@
       ]
     },
     {
+      "name": "generative-ui",
+      "category": "05-coding-debugging-web-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "github-huggingface-dev",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -75,7 +110,7 @@
     },
     {
       "name": "huggingface-spaces",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -83,7 +118,15 @@
     },
     {
       "name": "human-mode-skill-router",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "indie-game-director",
+      "category": "06-3d-blender-unity-and-gamedev",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -91,7 +134,15 @@
     },
     {
       "name": "live-docs-code-accuracy",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "lmm-engineering-prompt-hardener",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -99,7 +150,7 @@
     },
     {
       "name": "long-chat-memory-handoff",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -117,15 +168,56 @@
     },
     {
       "name": "multi-level-coding-suite",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "file_count": 1,
       "files": [
         "SKILL.md"
       ]
     },
     {
+      "name": "roleplay-memory-engine",
+      "category": "07-immersive-roleplay-and-worldbuilding",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "roleplay-worldbuilder-cast",
+      "category": "07-immersive-roleplay-and-worldbuilding",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "skill-creator",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "file_count": 18,
+      "files": [
+        "SKILL.md",
+        "assets/discipline-template.md",
+        "assets/evals-schema.json",
+        "assets/pattern-template.md",
+        "assets/reference-template.md",
+        "assets/technique-template.md",
+        "evals/evals.json",
+        "evals/trigger_eval.json",
+        "references/architecture-and-spec.md",
+        "references/behavior-shaping-and-tdd.md",
+        "references/cross-ai-export-guide.md",
+        "references/evals-and-schemas.md",
+        "references/trigger-and-sdo-playbook.md",
+        "scripts/eval_benchmark.py",
+        "scripts/export_skill.py",
+        "scripts/scaffold_skill.py",
+        "scripts/self_test.py",
+        "scripts/validate_skill.py"
+      ]
+    },
+    {
       "name": "speed-context-compactor",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -133,7 +225,15 @@
     },
     {
       "name": "systematic-thinker-debugger",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "tavily-deep-research",
+      "category": "04-research-memory-and-voice",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -141,7 +241,7 @@
     },
     {
       "name": "voice-to-action-capture",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -159,8 +259,16 @@
       ]
     },
     {
+      "name": "web-app-development",
+      "category": "05-coding-debugging-web-and-cloud",
+      "file_count": 1,
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
       "name": "zero-auth-fast-research",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "file_count": 1,
       "files": [
         "SKILL.md"
@@ -187,7 +295,29 @@
       "sha256": "dca8e8176ae10431a6216cc8a618c6b73f76bfbe517da37019b4aec1e6c5ebce",
       "skill_name": "agentic-tool-router",
       "skill_relative_path": "SKILL.md",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/blender-unity-3d-pipeline/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 3057,
+      "lines": 36,
+      "sha256": "fe704be56ff33e0dcbd2515d59e302358c47a6c48c2180f9ff252fffbc8f8541",
+      "skill_name": "blender-unity-3d-pipeline",
+      "skill_relative_path": "SKILL.md",
+      "category": "06-3d-blender-unity-and-gamedev",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/complete-devsecops-ai-security-encyclopedia/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 33558,
+      "lines": 203,
+      "sha256": "f86fd46d4a19eab703ffd1077ab93c2c357f83e7d297c043b3cf3dca0f256dc1",
+      "skill_name": "complete-devsecops-ai-security-encyclopedia",
+      "skill_relative_path": "SKILL.md",
+      "category": "08-mobile-autopilot-and-devsecops-study",
       "role": "primary_skill"
     },
     {
@@ -198,7 +328,7 @@
       "sha256": "db2eaa73b221f181d9dc85fdb973565a5bafe93a7cc25fb9b7e52f8e84e4546f",
       "skill_name": "deep-intent-brainstormer",
       "skill_relative_path": "SKILL.md",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
       "role": "primary_skill"
     },
     {
@@ -209,7 +339,7 @@
       "sha256": "1d8598a573554b569b85cbcba45a2384fb2e9a58019eff71c6a0895a4ef3ab08",
       "skill_name": "dual-ai-collab-protocol",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "role": "primary_skill"
     },
     {
@@ -220,7 +350,7 @@
       "sha256": "b5be145bd8fbac21d6600082a7968c81b97a2230cf487ce760a9ee9f21881b4c",
       "skill_name": "efficiency-option-controller",
       "skill_relative_path": "SKILL.md",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
       "role": "primary_skill"
     },
     {
@@ -231,7 +361,18 @@
       "sha256": "aed65eed6e249f9e7201d0e5d67a0222d8807fed1d6f65a8ee9b3598e16e7ee7",
       "skill_name": "fast-research-pro",
       "skill_relative_path": "SKILL.md",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/game-textures-pbr-master/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2818,
+      "lines": 31,
+      "sha256": "d406cebe9ee4537a02d4f8516b6f9e1639fab49c3f4c14eccdbdad4bf6b89999",
+      "skill_name": "game-textures-pbr-master",
+      "skill_relative_path": "SKILL.md",
+      "category": "06-3d-blender-unity-and-gamedev",
       "role": "primary_skill"
     },
     {
@@ -242,7 +383,7 @@
       "sha256": "ca0f53e12a10aa72ba712a8a51353665924930b5558354348e488946e7c54bbd",
       "skill_name": "gemini-web-auth-autopilot",
       "skill_relative_path": "SKILL.md",
-      "category": "05-mobile-and-web-autopilot",
+      "category": "08-mobile-autopilot-and-devsecops-study",
       "role": "primary_skill"
     },
     {
@@ -253,8 +394,8 @@
       "sha256": "c15164c219813fcdad8c837e2827487ae29944cb221a3277c016e4dd60ecd781",
       "skill_name": "gemini-web-auth-autopilot",
       "skill_relative_path": "references/gemini-mobile-gem.md",
-      "category": "05-mobile-and-web-autopilot",
-      "role": "supplementary_reference"
+      "category": "08-mobile-autopilot-and-devsecops-study",
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/gemini-web-auth-autopilot/references/obstacle-recovery.md",
@@ -264,8 +405,8 @@
       "sha256": "2607feef1f127f455c8a0987568e55df675732eef7459073deaf1852c649bab2",
       "skill_name": "gemini-web-auth-autopilot",
       "skill_relative_path": "references/obstacle-recovery.md",
-      "category": "05-mobile-and-web-autopilot",
-      "role": "supplementary_reference"
+      "category": "08-mobile-autopilot-and-devsecops-study",
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/gemini-web-auth-autopilot/references/safe-auth-and-plugins.md",
@@ -275,8 +416,19 @@
       "sha256": "648bdec76166168af9c3019e66e3f6049c5ad97021377a71a141a88bfcba44b4",
       "skill_name": "gemini-web-auth-autopilot",
       "skill_relative_path": "references/safe-auth-and-plugins.md",
-      "category": "05-mobile-and-web-autopilot",
-      "role": "supplementary_reference"
+      "category": "08-mobile-autopilot-and-devsecops-study",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/generative-ui/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 8063,
+      "lines": 155,
+      "sha256": "2044903ecf25870739a4902ca5f43cd9c028f7d1fa8a784b0b05af9037bb94dd",
+      "skill_name": "generative-ui",
+      "skill_relative_path": "SKILL.md",
+      "category": "05-coding-debugging-web-and-cloud",
+      "role": "primary_skill"
     },
     {
       "archive_path": "skills/github-huggingface-dev/SKILL.md",
@@ -286,7 +438,7 @@
       "sha256": "0dbc20d9b6ce8a78edf16563f20ef26a5c2cb19db446b8331b068c7b6d851302",
       "skill_name": "github-huggingface-dev",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "role": "primary_skill"
     },
     {
@@ -297,7 +449,7 @@
       "sha256": "99dfe85b248164fafd80703488889c1a24c973c888e7a7c9a0202f1d57aa09db",
       "skill_name": "huggingface-spaces",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "role": "primary_skill"
     },
     {
@@ -308,7 +460,18 @@
       "sha256": "b0f766cbe9d71345687817b3c8f9bf056d871a36682622c0abc63ff77aa64f62",
       "skill_name": "human-mode-skill-router",
       "skill_relative_path": "SKILL.md",
-      "category": "02-agentic-brain-and-routing",
+      "category": "03-agentic-brain-and-routing",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/indie-game-director/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 1919,
+      "lines": 23,
+      "sha256": "d535024bb18e7b7a5e844d7ceacd9046313d96c4ee0b263a04e0f664a1752aa4",
+      "skill_name": "indie-game-director",
+      "skill_relative_path": "SKILL.md",
+      "category": "06-3d-blender-unity-and-gamedev",
       "role": "primary_skill"
     },
     {
@@ -319,7 +482,18 @@
       "sha256": "64cdd24594a55c9db37d6964d5a1312228d835e9619b492fe3e4dc8b985fee98",
       "skill_name": "live-docs-code-accuracy",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/lmm-engineering-prompt-hardener/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 27910,
+      "lines": 434,
+      "sha256": "1a43fabb9e952734d560ebc331df0e49e4578a23e50fc8547dbc1a604ce677d8",
+      "skill_name": "lmm-engineering-prompt-hardener",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
       "role": "primary_skill"
     },
     {
@@ -330,7 +504,7 @@
       "sha256": "bef7883914d304292bf159494e32fe799631de517ddf9385351fc56f9b47339a",
       "skill_name": "long-chat-memory-handoff",
       "skill_relative_path": "SKILL.md",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "role": "primary_skill"
     },
     {
@@ -353,7 +527,7 @@
       "skill_name": "multi-agent-task-splitter",
       "skill_relative_path": "references/cli-swarm-and-subagent-templates.md",
       "category": "01-flagship-superskills",
-      "role": "supplementary_reference"
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/multi-agent-task-splitter/references/swarm-board-and-portable-prompt.md",
@@ -364,7 +538,7 @@
       "skill_name": "multi-agent-task-splitter",
       "skill_relative_path": "references/swarm-board-and-portable-prompt.md",
       "category": "01-flagship-superskills",
-      "role": "supplementary_reference"
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/multi-level-coding-suite/SKILL.md",
@@ -374,8 +548,228 @@
       "sha256": "8a39f296fc312bbd15989f71c4473ef9991844bbe99d0bfb206c21753453faba",
       "skill_name": "multi-level-coding-suite",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
       "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/roleplay-memory-engine/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 4676,
+      "lines": 46,
+      "sha256": "bc90439cd81ced71ee60d8367281d07edd889f3153abbb683998507b349c5527",
+      "skill_name": "roleplay-memory-engine",
+      "skill_relative_path": "SKILL.md",
+      "category": "07-immersive-roleplay-and-worldbuilding",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/roleplay-worldbuilder-cast/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2034,
+      "lines": 21,
+      "sha256": "f587baf72ac631603a45bbeb009f8ef57fed0fddc5b30b8e24195f917631163f",
+      "skill_name": "roleplay-worldbuilder-cast",
+      "skill_relative_path": "SKILL.md",
+      "category": "07-immersive-roleplay-and-worldbuilding",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/skill-creator/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 12789,
+      "lines": 157,
+      "sha256": "32afc5ee88fb965c9bb20dcc34880d4c88aa043b6380abb64615708364ff20b1",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "SKILL.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/skill-creator/assets/discipline-template.md",
+      "section": "skills",
+      "bytes_utf8": 1697,
+      "lines": 40,
+      "sha256": "598037535aa614729075c7a59bd443168539ce40a3b3620ef4bab0303005d79d",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "assets/discipline-template.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/assets/evals-schema.json",
+      "section": "skills",
+      "bytes_utf8": 1198,
+      "lines": 42,
+      "sha256": "34542669083adc65610be102d2b8fe82dec97de88af2a2063a781a6d97c047da",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "assets/evals-schema.json",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/assets/pattern-template.md",
+      "section": "skills",
+      "bytes_utf8": 1277,
+      "lines": 39,
+      "sha256": "3060979747f96216ec0c07a74197d9a57094534bd4b0118a550ad661d446507c",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "assets/pattern-template.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/assets/reference-template.md",
+      "section": "skills",
+      "bytes_utf8": 1034,
+      "lines": 30,
+      "sha256": "bc9e646de792f86422db903d85efa83bf450adfd9ab6e2001644d985c177cf04",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "assets/reference-template.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/assets/technique-template.md",
+      "section": "skills",
+      "bytes_utf8": 1396,
+      "lines": 33,
+      "sha256": "0c14d5bac1b02c41f382a3a0b66b475188681edb6477d60a07cea6cfab2361ac",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "assets/technique-template.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/evals/evals.json",
+      "section": "skills",
+      "bytes_utf8": 2784,
+      "lines": 43,
+      "sha256": "1921c7b10b67908fa13a857b52d43cbd0c5766d04a0bc12236a1da15d59c5555",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "evals/evals.json",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/evals/trigger_eval.json",
+      "section": "skills",
+      "bytes_utf8": 3864,
+      "lines": 102,
+      "sha256": "7a31f7cf29bbc8005d727684c0fabc83e0cc049f6665f10185ca5898c639345b",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "evals/trigger_eval.json",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/references/architecture-and-spec.md",
+      "section": "skills",
+      "bytes_utf8": 8048,
+      "lines": 109,
+      "sha256": "2a454fb33836558e9c1a496f9b20fa77f928d7d9e9c1c3dac688102adc1bdb0e",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "references/architecture-and-spec.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/references/behavior-shaping-and-tdd.md",
+      "section": "skills",
+      "bytes_utf8": 9795,
+      "lines": 119,
+      "sha256": "65b11accc1beff137fcaa907f8deefb68cade93267c182b30aff2a165d6d9f6d",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "references/behavior-shaping-and-tdd.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/references/cross-ai-export-guide.md",
+      "section": "skills",
+      "bytes_utf8": 5556,
+      "lines": 90,
+      "sha256": "c04de1cd065fad2205b5c54967dd384770015ec01b4f2f34c9fa281fe6a67276",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "references/cross-ai-export-guide.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/references/evals-and-schemas.md",
+      "section": "skills",
+      "bytes_utf8": 6622,
+      "lines": 193,
+      "sha256": "20f2a030e0e324ce321739c0c9f6409b427becf5fe29fce674bdba7c07a09ddf",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "references/evals-and-schemas.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/references/trigger-and-sdo-playbook.md",
+      "section": "skills",
+      "bytes_utf8": 7581,
+      "lines": 108,
+      "sha256": "ab0d33fb0791957efdfa0f43b19300a264e7461170ddc0303180c563ba9642fb",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "references/trigger-and-sdo-playbook.md",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/scripts/eval_benchmark.py",
+      "section": "skills",
+      "bytes_utf8": 41032,
+      "lines": 877,
+      "sha256": "6c338659ac7650c2d19464868810254dd55ecd5e51759323a18c24c1ead00b0f",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "scripts/eval_benchmark.py",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/scripts/export_skill.py",
+      "section": "skills",
+      "bytes_utf8": 9463,
+      "lines": 244,
+      "sha256": "91d66e1fd53e7b6f3fb74caa70684f3af298a27073ae1a568b498517a420afdb",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "scripts/export_skill.py",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/scripts/scaffold_skill.py",
+      "section": "skills",
+      "bytes_utf8": 12251,
+      "lines": 306,
+      "sha256": "acb114683bf7ee25e6c383a908557b89dc4241db631525238623dd6d20aac590",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "scripts/scaffold_skill.py",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/scripts/self_test.py",
+      "section": "skills",
+      "bytes_utf8": 15736,
+      "lines": 365,
+      "sha256": "ffd3b4151756cb82f9ada1fc8deecb80902eee5a3e0a40bd40252346be92fc2d",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "scripts/self_test.py",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/skill-creator/scripts/validate_skill.py",
+      "section": "skills",
+      "bytes_utf8": 33232,
+      "lines": 840,
+      "sha256": "92dece7a71d6ee7d8e93824fc3292c2ec438409286c89d9baf286b592d2e79e0",
+      "skill_name": "skill-creator",
+      "skill_relative_path": "scripts/validate_skill.py",
+      "category": "02-meta-skill-creator-and-lmm-prompt-engineering",
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/speed-context-compactor/SKILL.md",
@@ -385,7 +779,7 @@
       "sha256": "b69df29806bf9a2ff312ff568a84983dcc762be2589b1875a6c46742c435ae93",
       "skill_name": "speed-context-compactor",
       "skill_relative_path": "SKILL.md",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "role": "primary_skill"
     },
     {
@@ -396,7 +790,18 @@
       "sha256": "ce8029b0c8475069b0989076e4a59d1acb849c4ca2c60fc814f0a3425e5d0f79",
       "skill_name": "systematic-thinker-debugger",
       "skill_relative_path": "SKILL.md",
-      "category": "04-coding-debugging-and-cloud",
+      "category": "05-coding-debugging-web-and-cloud",
+      "role": "primary_skill"
+    },
+    {
+      "archive_path": "skills/tavily-deep-research/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 2244,
+      "lines": 24,
+      "sha256": "86f50788613f7c3ce5ff84067005b942a61c39735985cc473b1ad96f0896b6d9",
+      "skill_name": "tavily-deep-research",
+      "skill_relative_path": "SKILL.md",
+      "category": "04-research-memory-and-voice",
       "role": "primary_skill"
     },
     {
@@ -407,7 +812,7 @@
       "sha256": "8a794e6f70d75e98cad47edfb68f1a35a01ed58706ea6cdb9e34f4701705ed09",
       "skill_name": "voice-to-action-capture",
       "skill_relative_path": "SKILL.md",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "role": "primary_skill"
     },
     {
@@ -430,7 +835,7 @@
       "skill_name": "web-and-cli-navigator",
       "skill_relative_path": "references/mcp-and-cli-atlas.md",
       "category": "01-flagship-superskills",
-      "role": "supplementary_reference"
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/web-and-cli-navigator/references/senior-and-form-playbooks.md",
@@ -441,7 +846,7 @@
       "skill_name": "web-and-cli-navigator",
       "skill_relative_path": "references/senior-and-form-playbooks.md",
       "category": "01-flagship-superskills",
-      "role": "supplementary_reference"
+      "role": "bundled_resource"
     },
     {
       "archive_path": "skills/web-and-cli-navigator/references/universal-portable-prompt.md",
@@ -452,7 +857,18 @@
       "skill_name": "web-and-cli-navigator",
       "skill_relative_path": "references/universal-portable-prompt.md",
       "category": "01-flagship-superskills",
-      "role": "supplementary_reference"
+      "role": "bundled_resource"
+    },
+    {
+      "archive_path": "skills/web-app-development/SKILL.md",
+      "section": "skills",
+      "bytes_utf8": 7013,
+      "lines": 132,
+      "sha256": "2907cb6021e5eec7d94832220356a9213e26a9456c84675fb13bbd4bc2effec2",
+      "skill_name": "web-app-development",
+      "skill_relative_path": "SKILL.md",
+      "category": "05-coding-debugging-web-and-cloud",
+      "role": "primary_skill"
     },
     {
       "archive_path": "skills/zero-auth-fast-research/SKILL.md",
@@ -462,15 +878,22 @@
       "sha256": "a6eff5b5562b47f6eb1b09365bfd591861e971e5475048e0b6d20cb3db2e8f5d",
       "skill_name": "zero-auth-fast-research",
       "skill_relative_path": "SKILL.md",
-      "category": "03-research-memory-and-voice",
+      "category": "04-research-memory-and-voice",
       "role": "primary_skill"
+    },
+    {
+      "archive_path": "mcp-configs/3d-blender-huggingface-mcp.json",
+      "section": "mcp-configs",
+      "bytes_utf8": 495,
+      "lines": 29,
+      "sha256": "918559186525bd32e8beec7f04d1eef4a8c5f80e803608c20bdd83b4937dd88e"
     },
     {
       "archive_path": "mcp-configs/ZERO_AUTH_MCP_AND_CONNECTORS_GUIDE.md",
       "section": "mcp-configs",
-      "bytes_utf8": 2728,
-      "lines": 32,
-      "sha256": "b4b6e8371244280f04ff7bdf98f57b621eeca300a91b6b54eb787e1ccab1389d"
+      "bytes_utf8": 2979,
+      "lines": 33,
+      "sha256": "dbded50062aff83e168a1eef92419d78633dcf098d286bc044d507a5e858d67e"
     },
     {
       "archive_path": "mcp-configs/fast-daily-driver-mcp.json",
@@ -517,9 +940,9 @@
     {
       "archive_path": "guides/COMMAND_CHEATSHEET.md",
       "section": "guides",
-      "bytes_utf8": 3111,
-      "lines": 27,
-      "sha256": "fa0cf5b367d009ab91465f97b2c4d1a07e427c5e7c8deca9d189b779d17537d0"
+      "bytes_utf8": 4334,
+      "lines": 33,
+      "sha256": "f389fb11aa045beaddbf1c2fcbeaa601a229ad3fd72869e4d78ff45f861ab0ad"
     },
     {
       "archive_path": "guides/HUMAN_QUICKSTART_GUIDE.md",

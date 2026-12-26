@@ -1,0 +1,43 @@
+{
+  "skill_name": "skill-creator",
+  "version": "2.0.0",
+  "evals": [
+    {
+      "id": 1,
+      "name": "create-new-skill-from-workflow",
+      "prompt": "Turn our FastAPI + ZeroGPU Hugging Face Space deployment workflow into a clean reusable skill named hf-zerogpu-fastapi with a validation script, a progressive-disclosure reference doc, and starter evals.",
+      "expected_output": "Creates a spec-compliant skill directory hf-zerogpu-fastapi/ with valid YAML frontmatter, concise SKILL.md (<300 lines), 1-level-deep reference with TOC, zero-dependency Python helper script invoked via python3, and passes validate_skill.py --strict with grade A/A+.",
+      "files": [],
+      "assertions": [
+        "Folder name matches lowercase kebab-case frontmatter name 'hf-zerogpu-fastapi'",
+        "Description is third-person, includes concrete triggers and a negative boundary, and stays under 600 characters",
+        "SKILL.md stays under 300 lines and links all references 1 level deep using forward slashes",
+        "validate_skill.py --strict exits 0 with score >= 90"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "audit-and-upgrade-existing-skill",
+      "prompt": "Audit my existing skill at ~/.gemini/skills/complete-devsecops-ai-security-encyclopedia, flag its progressive-disclosure and trigger weaknesses, and propose a surgical split without breaking its name or dropping any existing rules.",
+      "expected_output": "Runs validate_skill.py --check-overlaps --audit-restrictions, reports exact line/token bloat and score breakdown, preserves the original skill name, and maps a 1-level-deep references/ split.",
+      "files": [],
+      "assertions": [
+        "Runs scripts/validate_skill.py instead of eyeballing",
+        "Preserves original skill folder name and existing domain rules",
+        "Identifies concrete token/progressive-disclosure metrics and actionable split plan"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "optimize-trigger-and-export-multi-ai",
+      "prompt": "Test whether my dual-ai-collab-protocol skill description collides with any other skills in ~/.gemini/skills, score a trigger eval set, and export it as an Multi-Model LMM JSON pack plus a Claude Code .skill archive.",
+      "expected_output": "Runs score-triggers against ~/.gemini/skills, reports Precision/Recall/F1 and sibling collisions, and generates validated .json and .skill export artifacts via scripts/export_skill.py.",
+      "files": [],
+      "assertions": [
+        "Runs scripts/eval_benchmark.py score-triggers with --skills-root",
+        "Runs scripts/export_skill.py for both lmm-json and skill-archive",
+        "Exported LMM JSON Skill Pack contains exact required keys (name, category, description, content, resources, metadata)"
+      ]
+    }
+  ]
+}

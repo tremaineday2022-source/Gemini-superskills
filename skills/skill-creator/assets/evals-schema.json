@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Agent Skill Evaluation Suite",
+  "description": "Schema for evals/evals.json task evaluation suites used by skill-creator.",
+  "type": "object",
+  "required": ["skill_name", "evals"],
+  "properties": {
+    "skill_name": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "version": {
+      "type": "string"
+    },
+    "evals": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "prompt", "expected_output"],
+        "properties": {
+          "id": { "type": "integer", "minimum": 1 },
+          "name": { "type": "string", "minLength": 1 },
+          "prompt": { "type": "string", "minLength": 10 },
+          "expected_output": { "type": "string", "minLength": 5 },
+          "files": {
+            "type": "array",
+            "items": { "type": "string" },
+            "default": []
+          },
+          "assertions": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 5 },
+            "default": []
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "query": "Create a new reusable AI skill for auditing Android APK release signatures with a Python validator script and evals",
+    "should_trigger": true,
+    "bucket": "positive_direct"
+  },
+  {
+    "query": "Upgrade our existing skill-creator skill so its SKILL.md structure, validation, and benchmark scripts perform at peak precision",
+    "should_trigger": true,
+    "bucket": "positive_direct"
+  },
+  {
+    "query": "Audit all skills in ~/.gemini/skills for spec compliance, broken links, token bloat, and trigger collisions",
+    "should_trigger": true,
+    "bucket": "positive_direct"
+  },
+  {
+    "query": "Optimize the YAML description of my fast-research-pro skill to fix undertriggering and test it against sibling skills",
+    "should_trigger": true,
+    "bucket": "positive_direct"
+  },
+  {
+    "query": "hey gemini can u turn the huggingface zerogpu deploy steps we just nailed into a clean skill so deepseek and qwen can import it too",
+    "should_trigger": true,
+    "bucket": "positive_edge"
+  },
+  {
+    "query": "package my custom skills folder into a .skill archive for claude code and a 1-tap json pack for multi-model lmm",
+    "should_trigger": true,
+    "bucket": "positive_edge"
+  },
+  {
+    "query": "my custom skill keeps getting ignored by the agent even when it should fire — help me run trigger evals and tighten its SKILL.md",
+    "should_trigger": true,
+    "bucket": "positive_edge"
+  },
+  {
+    "query": "benchmark the old vs new version of our code-review skill and render an offline html report of pass rates and token delta",
+    "should_trigger": true,
+    "bucket": "positive_edge"
+  },
+  {
+    "query": "Convert this messy 600-line workflow doc into a progressive-disclosure skill package with scripts/ and references/",
+    "should_trigger": true,
+    "bucket": "positive_competitive"
+  },
+  {
+    "query": "Scaffold a discipline archetype skill with a rationalization table and validate it against the agentskills.io specification",
+    "should_trigger": true,
+    "bucket": "positive_competitive"
+  },
+  {
+    "query": "Fix the syntax bug in src/server.py line 48 where FastAPI returns HTTP 422 on POST /api/jobs",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Turn off my roleplay skills and switch me to Chill Chat mode using the router",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Write a README.md with YAML frontmatter for my Jekyll blog post about deploying Android apps",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Just explain in two short bullets what progressive disclosure means in UI design — do not edit any files",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Sign my Android production app release build and bump versionCode for Android / iOS Smartphone",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Benchmark PostgreSQL vs SQLite WAL insert throughput with a quick Python script",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Create a new GitHub repository and push my finished Python CLI project after running pytest",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Help me design a fantasy RPG character sheet and faction lore doc for our roleplay campaign",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Run DeepSeek and Qwen in parallel to refactor my React dashboard and verify the API response shape",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  },
+  {
+    "query": "Record this timeout error in learning-capabilities so we remember the fix next time",
+    "should_trigger": false,
+    "bucket": "negative_near_miss"
+  }
+]

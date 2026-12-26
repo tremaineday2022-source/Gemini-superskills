@@ -25,3 +25,9 @@ Drop any of these shortcut tags anywhere in your Gemini message to snap into exa
 | **`!save`** / **`!handoff`** | `long-chat-memory-handoff` | Compresses a long chat into a zero-hallucination Gemini Notebook Save State |
 | **`!stuck`** | `gemini-web-auth-autopilot` | 3-bullet screenshot rescue (*Where you are -> Exact button to tap -> What happens next*) |
 | **`!chill`** / **`!human`** | `human-mode-skill-router` | Pure natural human chat — silences all templates, menus, and auto-coding |
+| **`!harden`** / **`!audit-prompt`** | `lmm-engineering-prompt-hardener` | Runs the 6-phase LMM prompt hardening, multimodal schema & perturbation stress-test pipeline |
+| **`!mobile`** / **`!pc`** / **`!shader`** / **`!polyhaven`** | `game-textures-pbr-master` | Locks 3D budgets to Mobile 60fps or PC URP/HDRP, generates Blender `bpy` shaders, or pulls free CC0 Poly Haven textures |
+| **`!3d`** / **`!blender`** / **`!unity`** / **`!game`** | `blender-unity-3d-pipeline` / `indie-game-director` | AI 3D cleanup, Blender 4.x `bpy` scripts, Unity URP/HDRP export & 2-week playable vertical slice producer |
+| **`!rp`** / **`!recap`** / **`!ooc`** / **`!save`** | `roleplay-memory-engine` | High-memory roleplay with silent Pre-Turn Verification, strict player agency & Notebook `LORE_SAVE_STATE` |
+| **`!npc`** / **`!world`** / **`!arc`** / **`!chemistry`** / **`!cast-check`** | `roleplay-worldbuilder-cast` | Builds distinct NPC cards, 1-page World Bibles, 3-act arcs, rivalry/romance tension & plot-hole audits |
+| **`/scope`** / **`/inventory`** / **`/surface`** | `complete-devsecops-ai-security-encyclopedia` | Educational white-box defensive architecture, AI/LLM security & automated verification study commands |
